@@ -1721,6 +1721,29 @@ html body .toc-number,html body .section-number,html body .subsection-number{col
 #main .tools-grid>.tool-card{margin-left:0!important;margin-right:0!important;min-width:0;box-sizing:border-box}
 }
 </style>
+<style>
+[data-aidn-oculto]{display:none!important}
+</style>
+<style>
+.header{padding-top:1.25rem!important;padding-bottom:1.25rem!important}
+.header .logo-container{margin-bottom:.5rem!important}
+.header .logo-container,.header .logo-aidn{height:68px!important;width:auto}
+.header .logo-aidn{margin-left:auto;margin-right:auto}
+.header .tagline{margin-top:.35rem!important}
+@media (max-width:640px){
+.header{padding-top:.75rem!important;padding-bottom:.75rem!important}
+.header .logo-container,.header .logo-aidn{height:48px!important}
+.header h1{font-size:1.35rem!important;margin-bottom:.15rem!important}
+.header .tagline{display:none}
+#main nav[aria-label="Elige tu camino"]>div:first-child{gap:.5rem!important}
+#main .aidn-cam{flex:1 1 100%!important;padding:.5rem .75rem!important;font-size:.88rem;line-height:1.35}
+#main .aidn-accesos{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.5rem;margin-top:.75rem}
+#main .aidn-accesos a{padding:.5rem!important;font-size:.88rem;line-height:1.3}
+#main .aidn-accesos span{display:none}
+#main .aidn-precios{margin-top:.5rem!important;padding:.5rem}
+#main .aidn-precios a{padding:.45rem;font-size:.9rem}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -1756,9 +1779,9 @@ html body .toc-number,html body .section-number,html body .subsection-number{col
 
 <main id="main" role="main" tabindex="-1">
 <div class="content">
-<nav aria-label="Elige tu camino" style="max-width:70rem;margin:1.5rem auto;padding:0 1rem"><div style="display:flex;flex-wrap:wrap;gap:1rem"><a href="#seccion-strategy" class="aidn-cam"><strong style="font-size:1.15rem">AIDN Strategy</strong><br>Para quien dirige una organización y necesita rumbo.</a><a href="#ruta-emprendedor-hero" class="aidn-cam"><strong style="font-size:1.15rem">Ruta del Emprendedor</strong><br>Para quien va a iniciar un negocio en orden.</a><a href="#seccion-resico" class="aidn-cam"><strong style="font-size:1.15rem">AIDN Taxes</strong><br>Para quien ya factura y quiere cumplir sin improvisar.</a></div><div class="aidn-accesos"><a href="#seccion-brujula"><strong>Brújula Estratégica</strong><span>De 3 a 4 minutos, sin dejar datos</span></a><a href="#seccion-calculadora"><strong>Calculadora de membresía</strong><span>Estima tu honorario por régimen y alcance</span></a></div>
+<nav aria-label="Elige tu camino" style="max-width:70rem;margin:1.5rem auto;padding:0 1rem"><div style="display:flex;flex-wrap:wrap;gap:1rem"><a href="#seccion-strategy" class="aidn-cam"><strong style="font-size:1.15rem">AIDN Strategy</strong><br>Para quien dirige una organización y necesita rumbo.</a><a href="#ruta-emprendedor-hero" class="aidn-cam"><strong style="font-size:1.15rem">Ruta del Emprendedor</strong><br>Para quien va a iniciar un negocio en orden.</a><a href="#seccion-resico" class="aidn-cam"><strong style="font-size:1.15rem">AIDN Taxes</strong><br>Para quien ya factura y quiere cumplir sin improvisar.</a></div><div class="aidn-accesos"><a href="#seccion-brujula"><strong>Brújula Estratégica</strong><span>De 3 a 4 minutos, sin dejar datos</span></a><a href="#seccion-calculadora"><strong>Calculadora de membresía</strong><span>Estima tu membresía por régimen y perfil</span></a></div>
 <p class="aidn-precios"><a href="#precios-2027">Precios a partir del 1 de marzo de 2027</a></p></nav>
-<div class="aidn-aviso"><p style="margin:0"><strong>Vigencia de honorarios.</strong> Los precios destacados aplican a partir del 1 de marzo de 2027. Hasta el 28 de febrero de 2027 se cobra el precio vigente indicado debajo de cada uno.</p></div>
+<div class="aidn-aviso"><p style="margin:0"><strong>Vigencia de honorarios.</strong> Los precios destacados aplican a partir del 1 de marzo de 2027. Hasta el 28 de febrero de 2027 se cobra el precio vigente indicado debajo de cada uno. Los acuerdos de precio preferencial de membresías individuales celebrados en 2026 se respetan durante 2027: a esas membresías no se les aplican las nuevas tarifas.</p></div>
 <div class="aidn-aviso"><p style="margin:0 0 .5rem;font-size:1.2rem"><strong>Expedientes 100 % digitales</strong></p><p style="margin:0">Si tu documentación está en papel, entrégala en lo posible digitalizada a sauldavila@aidnstrategic.com o por <a href="https://wa.me/528110632844">WhatsApp al +52 81 1063 2844</a>. Conserva tus originales y no envíes contraseñas ni tu e.firma sin acordar antes cómo.</p></div>
 <div class="aidn-herr aidn-corto"><p><strong>Herramientas propias de AIDN</strong></p><p>Aplicaciones de desarrollo propio para AIDN Strategy y AIDN Taxes, que agilizan cálculos, procedimientos y planeaciones.</p><p><a href="#herramientas-aidn">Ver las herramientas</a></p></div>
 
@@ -3594,6 +3617,7 @@ Jackson, T. L. (2019). <em>Hoshin Kanri for the lean enterprise: Developing comp
 <!-- SECCIÓN 1: RESICO -->
 <section class="section" id="seccion-resico">
 <div class="aidn-aviso"><p style="margin:0"><strong>Herramienta propia:</strong> en Taxes trabajamos con el Sistema RESICO Emprendedor, Declaración Anual SyS y Prefactura RESICO.</p></div>
+<div class="aidn-aviso"><p><strong>Membresía fiscal.</strong> A partir del 1 de marzo de 2027, los servicios fiscales periódicos funcionan como membresía: incluye los apoyos ordinarios, sin cobro por trámite. Lo que exceda su alcance se cotiza de manera independiente con cada cliente.</p></div>
 
 <h2 class="section-title sr">
 <span class="section-number">1</span>
@@ -3609,7 +3633,7 @@ Personas físicas · RESICO
   <li>Pueden tributar en RESICO quienes también perciban ingresos por sueldos y salarios, <strong>siempre que la suma de ambos no exceda los $5 millones anuales</strong> establecidos como límite del régimen (art. 113-E, fracc. II, LISR).</li>
   <li>Quedan excluidos quienes tributen en el régimen de coordinados o que tengan establecimiento permanente en el extranjero.</li>
  </ul>
-<div class="info-box info"><p class="info-box-title">Desde el 1 de enero de 2027: opción de IVA al 7 %</p><p>Las personas físicas en RESICO pueden optar por pagar el 7 % sobre lo cobrado, sin acreditar el IVA de sus gastos. El CFDI sigue trasladando el 16 %. Se declara junto con el ISR, a más tardar el día 17 del mes siguiente, y una vez elegida no puede cambiarse en el ejercicio (reglas 3.13.38 y 3.13.39 de la RMF 2027).</p><p><strong>Nota:</strong> el IVA al 7 % es opcional. AIDN evalúa cada caso y, a criterio del asesor, lo aplica para disminuir la carga fiscal siempre que el beneficio sea mayor que el costo. La opción del 7&#8239;% no aplica a actividades a tasa 0&#8239;%, como las del sector primario, porque no generan IVA a cargo.</p><p><strong>Tasas de ISR en RESICO, personas físicas, vigentes a partir del 1 de enero de 2027</strong></p><div style="overflow-x:auto"><p class="aidn-isr-nota"><small>Ingresos cobrados, sin IVA.</small></p><table class="aidn-isr"><thead><tr><th>Ingresos cobrados al mes, sin IVA</th><th>Ingresos cobrados al año, sin IVA</th><th>Ingresos cobrados al trimestre, sin IVA (opcional)</th><th>Tasa</th></tr></thead><tbody><tr><td>Hasta $25&#8239;000</td><td>Hasta $300&#8239;000</td><td>Hasta $75&#8239;000</td><td style="text-align:right">1.00 %</td></tr><tr><td>Hasta $50&#8239;000</td><td>Hasta $600&#8239;000</td><td>Hasta $150&#8239;000</td><td style="text-align:right">1.10 %</td></tr><tr><td>Hasta $83&#8239;333.33</td><td>Hasta $1&#8239;000&#8239;000</td><td>Hasta $249&#8239;999.99</td><td style="text-align:right">1.50 %</td></tr><tr><td>Hasta $208&#8239;333.33</td><td>Hasta $2&#8239;500&#8239;000</td><td>Hasta $624&#8239;999.99</td><td style="text-align:right">2.00 %</td></tr><tr><td>Hasta $5&#8239;000&#8239;000</td><td>Hasta $5&#8239;000&#8239;000</td><td>Hasta $5&#8239;000&#8239;000</td><td style="text-align:right">2.50 %</td></tr></tbody></table></div><p><small>Arts. 113-E y 113-F de la Ley del ISR; reforma publicada en el DOF el 13 de noviembre de 2026. Los porcentajes no cambian: el último tramo mensual y anual llega a $5&#8239;000&#8239;000.</small></p><p><strong>Pago trimestral del ISR: es opcional</strong> (regla 3.13.35). Vence el día 17 de abril, julio, octubre y enero. Como el IVA se paga cada mes, AIDN presenta en todos los casos las declaraciones de IVA e ISR a la par, mensualmente. Si un cliente solicita expresamente la declaración trimestral de ISR, así se hará.</p><p><strong>Buzón tributario y e.firma:</strong> en RESICO serán exigibles a partir del 1 de enero de 2028. Recomendamos tramitarlos desde 2027.</p></div>
+<div class="info-box info"><p class="info-box-title">Desde el 1 de enero de 2027: opción de IVA al 7 %</p><p>Las personas físicas en RESICO pueden optar por pagar el 7 % sobre lo cobrado, sin acreditar el IVA de sus gastos. El CFDI sigue trasladando el 16 %. Se declara junto con el ISR, a más tardar el día 17 del mes siguiente, y una vez elegida no puede cambiarse en el ejercicio (reglas 3.13.38 y 3.13.39 de la RMF 2027).</p><p><strong>Nota:</strong> el IVA al 7 % es opcional. AIDN evalúa cada caso y, a criterio del asesor, lo aplica para disminuir la carga fiscal siempre que el beneficio sea mayor que el costo. La opción del 7&#8239;% no aplica a actividades a tasa 0&#8239;%, como las del sector primario, porque no generan IVA a cargo.</p><p><strong>Tasas de ISR en RESICO, personas físicas, vigentes a partir del 1 de enero de 2027</strong></p><div style="overflow-x:auto"><p class="aidn-isr-nota"><small>Ingresos cobrados, sin IVA.</small></p><table class="aidn-isr"><thead><tr><th>Ingresos cobrados al mes, sin IVA</th><th>Ingresos cobrados al año, sin IVA</th><th>Ingresos cobrados al trimestre, sin IVA (opcional)</th><th>Tasa</th></tr></thead><tbody><tr><td>Hasta $25&#8239;000</td><td>Hasta $300&#8239;000</td><td>Hasta $75&#8239;000</td><td style="text-align:right">1.00 %</td></tr><tr><td>Hasta $50&#8239;000</td><td>Hasta $600&#8239;000</td><td>Hasta $150&#8239;000</td><td style="text-align:right">1.10 %</td></tr><tr><td>Hasta $83&#8239;333.33</td><td>Hasta $1&#8239;000&#8239;000</td><td>Hasta $249&#8239;999.99</td><td style="text-align:right">1.50 %</td></tr><tr><td>Hasta $208&#8239;333.33</td><td>Hasta $2&#8239;500&#8239;000</td><td>Hasta $624&#8239;999.99</td><td style="text-align:right">2.00 %</td></tr><tr><td>Hasta $5&#8239;000&#8239;000</td><td>Hasta $5&#8239;000&#8239;000</td><td>Hasta $5&#8239;000&#8239;000</td><td style="text-align:right">2.50 %</td></tr></tbody></table></div><p><small>La tabla mensual se toma del art. 113-E y la anual del art. 113-F de la Ley del ISR; la trimestral, de la regla 3.13.35 de la RMF 2027. Se reproducen sin alteración: el último renglón repite el límite de $5&#8239;000&#8239;000 porque así lo fija el texto legal.</small></p><p><strong>Pago trimestral del ISR: es opcional</strong> (regla 3.13.35). Vence el día 17 de abril, julio, octubre y enero. Como el IVA se paga cada mes, AIDN presenta en todos los casos las declaraciones de IVA e ISR a la par, mensualmente. Si un cliente solicita expresamente la declaración trimestral de ISR, así se hará.</p><p><strong>Buzón tributario y e.firma:</strong> en RESICO serán exigibles a partir del 1 de enero de 2028. Recomendamos tramitarlos desde 2027.</p></div>
 </div>
 
 <div class="info-box warning">
@@ -3627,7 +3651,7 @@ Personas físicas · RESICO
 <tbody>
 <tr>
 <td>
-<strong>Base</strong>
+<strong>Membresía</strong>
 <ul class="scope-list">
 <li class="included">Cumplimiento fiscal mensual con criterio de negocio</li>
 <li class="included">Asesoría directa vía WhatsApp: respuesta con contexto, no con formularios</li>
@@ -3635,35 +3659,21 @@ Personas físicas · RESICO
 <li class="excluded">No incluye gestiones físicas ante autoridades</li>
 </ul>
 </td>
-<td>Hasta nueve facturas incluidas; de la décima a la vigésima, $50 c/u hasta el 28 de febrero de 2027; sin cargo desde marzo</td>
+<td>Hasta 20 facturas al mes a partir del 1 de marzo de 2027.<br><small>Hasta el 28 de febrero de 2027: nueve incluidas; de la décima a la vigésima, $50 c/u.</small></td>
 <td class="price">$700<br><small>Vigente hasta el 28/02/2027: $600</small></td>
-</tr>
-<tr>
-<td>
-<strong>Integral</strong>
-<ul class="scope-list">
-<li class="included">Cumplimiento fiscal mensual con criterio de negocio</li>
-<li class="included">Asesoría con visión de largo plazo: no solo el mes, sino lo que el mes construye</li>
-<li class="included">Revisión y validación de facturas antes de que generen un problema</li>
-<li class="included">Análisis de acreditamientos de IVA: recuperas lo que la ley te permite, no lo que el sistema aplica por defecto</li>
-<li class="excluded">No incluye gestiones físicas ante autoridades</li>
-</ul>
-</td>
-<td>Hasta 20 facturas incluidas</td>
-<td class="price">$1050<br><small>Vigente hasta el 28/02/2027: $900</small></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p style="font-size:0.9rem;line-height:1.7;margin:0.8rem 0 0;color:var(--txt2);">Alcance Base: hasta nueve facturas al mes sin costo adicional; de la décima a la vigésima, cada factura adicional cuesta $50 hasta el 28 de febrero de 2027 y se suma al honorario mensual; desde marzo de 2027 no tiene cargo. Alcance Integral: incluye hasta 20 facturas al mes. Con más de 20 facturas al mes, AIDN capacita al cliente para que las elabore por su cuenta.</p>
+<p style="font-size:0.9rem;line-height:1.7;margin:0.8rem 0 0;color:var(--txt2);">La membresía incluye hasta 20 facturas al mes a partir del 1 de marzo de 2027. Hasta el 28 de febrero incluye nueve y cada una de la décima a la vigésima cuesta $50. Con más de 20, AIDN capacita al cliente para que las elabore por su cuenta.</p>
 
 <div style="margin-top:2.5rem;background:linear-gradient(135deg,#0c1f4a,#0f2560);border:1px solid rgba(3,180,214,0.25);border-radius:18px;padding:1.5rem 1.8rem;position:relative;overflow:hidden;box-shadow:0 -4px 24px rgba(0,0,0,0.10),0 4px 24px rgba(0,0,0,0.10),0 0 0 1px rgba(3,180,214,0.08);">
   <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#03b4d6,#0c2a85,#03b4d6);background-size:200% 100%;animation:calcTopLine 4s linear infinite;"></div>
-  <p style="font-family:'IBM Plex Mono', monospace;font-size:0.62rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#03b4d6;margin:0 0 0.6rem;">Tarifa de permanencia · RESICO Base · Mes 25 en adelante</p>
+  <p style="font-family:'IBM Plex Mono', monospace;font-size:0.62rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#03b4d6;margin:0 0 0.6rem;">Tarifa de permanencia · Membresía RESICO · Mes 25 en adelante</p>
   <p style="font-family:'Rajdhani', sans-serif;font-size:1.15rem;font-weight:700;color:#ffffff;margin:0 0 0.8rem;letter-spacing:0.3px;">Permanencia en padrón activo · <span style="color:#03b4d6;">$550 mensuales desde marzo de 2027 (hoy, $500)</span></p>
-  <p style="font-family:'IBM Plex Sans', sans-serif;font-size:0.9rem;line-height:1.75;color:rgba(255,255,255,0.72);margin:0 0 1rem;">Exclusivo del alcance <strong style="color:rgba(255,255,255,0.9);">RESICO · Base</strong>. Al cumplirse el mes 25 de permanencia ininterrumpida, AIDN actualiza de forma automática el honorario mensual a <strong style="color:rgba(255,255,255,0.9);">$550 a partir del 1 de marzo de 2027 (hasta entonces, $500)</strong>, sin que el cliente lo solicite. Es el reconocimiento de la firma a quienes han mantenido sus obligaciones al día durante dos años consecutivos: el inicio de una asociación sólida con AIDN y el punto de partida hacia el mediano y largo plazo que define las relaciones que realmente generan valor.</p>
+  <p style="font-family:'IBM Plex Sans', sans-serif;font-size:0.9rem;line-height:1.75;color:rgba(255,255,255,0.72);margin:0 0 1rem;">Exclusivo de la <strong style="color:rgba(255,255,255,0.9);">membresía RESICO de profesionales y emprendedores</strong>. Al cumplirse el mes 25 de permanencia ininterrumpida, AIDN actualiza de forma automática el honorario mensual a <strong style="color:rgba(255,255,255,0.9);">$550 a partir del 1 de marzo de 2027 (hasta entonces, $500)</strong>, sin que el cliente lo solicite. Es el reconocimiento de la firma a quienes han mantenido sus obligaciones al día durante dos años consecutivos: el inicio de una asociación sólida con AIDN y el punto de partida hacia el mediano y largo plazo que define las relaciones que realmente generan valor.</p>
   <div style="display:flex;align-items:center;gap:0.7rem;flex-wrap:wrap;">
-    <span style="display:inline-flex;align-items:center;gap:0.4rem;background:rgba(3,180,214,0.12);border:1px solid rgba(3,180,214,0.25);border-radius:20px;padding:0.3rem 0.8rem;font-family:'IBM Plex Mono', monospace;font-size:0.63rem;color:#03b4d6;letter-spacing:1.5px;text-transform:uppercase;">✦ Aplica: RESICO Base · Mes 25 en adelante</span>
+    <span style="display:inline-flex;align-items:center;gap:0.4rem;background:rgba(3,180,214,0.12);border:1px solid rgba(3,180,214,0.25);border-radius:20px;padding:0.3rem 0.8rem;font-family:'IBM Plex Mono', monospace;font-size:0.63rem;color:#03b4d6;letter-spacing:1.5px;text-transform:uppercase;">✦ Aplica: membresía RESICO · Mes 25 en adelante</span>
     <span style="display:inline-flex;align-items:center;gap:0.4rem;background:rgba(3,180,214,0.08);border:1px solid rgba(3,180,214,0.15);border-radius:20px;padding:0.3rem 0.8rem;font-family:'IBM Plex Mono', monospace;font-size:0.63rem;color:rgba(3,180,214,0.75);letter-spacing:1.5px;text-transform:uppercase;">✦ Sin adeudos ni baja de registro</span>
     <span style="display:inline-flex;align-items:center;gap:0.4rem;background:rgba(3,180,214,0.08);border:1px solid rgba(3,180,214,0.15);border-radius:20px;padding:0.3rem 0.8rem;font-family:'IBM Plex Mono', monospace;font-size:0.63rem;color:rgba(3,180,214,0.75);letter-spacing:1.5px;text-transform:uppercase;">✦ Otorgada proactivamente · No aplica a solicitud</span>
   </div>
@@ -3685,19 +3695,15 @@ Personas físicas · RESICO
 </thead>
 <tbody>
 <tr>
-<td><strong>Base</strong></td>
+<td><strong>Membresía</strong></td>
 <td class="price">$1400<br><small>Vigente hasta el 28/02/2027: $1250</small></td>
-<td>Cumplimiento fiscal mensual, presentación de declaraciones y validación de facturas (de una a nueve sin costo adicional; de la décima a la vigésima, $50 c/u hasta el 28 de febrero de 2027; sin cargo desde marzo).</td>
-</tr>
-<tr>
-<td><strong>Integral</strong></td>
-<td class="price">$2150<br><small>Vigente hasta el 28/02/2027: $1900</small></td>
-<td>Incluye análisis de acreditamientos de IVA y revisión de carga fiscal efectiva. Incluye hasta 20 facturas al mes.</td>
+<td>Membresía con cumplimiento fiscal mensual, presentación de declaraciones, validación de facturas y apoyos ordinarios. Hasta 20 facturas al mes a partir del 1 de marzo de 2027 (hasta el 28 de febrero, nueve incluidas y $50 por cada una de la décima a la vigésima). Con más de 20, AIDN capacita al cliente para que las elabore por su cuenta.</td>
 </tr>
 </tbody>
 </table>
 </div>
 
+<div class="info-box info"><p class="info-box-title">IVA en servicios médicos</p><p>Los servicios profesionales de médicos, cirujanos dentistas y médicos veterinarios prestados por personas físicas con título están exentos de IVA (art. 15, fracc. XIV, de la Ley del IVA y art. 41 de su Reglamento). Por ello, en esos honorarios no aplica el acreditamiento ni la opción del 7&#8239;%. Otros ingresos del consultorio pueden causar IVA y se evalúan aparte.</p></div>
 <div class="info-box warning" style="margin-top:1rem;">
  <p class="info-box-title">⚠️ Documentos requeridos · Médicos y dentistas</p>
  <p>Para prestar servicios fiscales a profesionales de la salud es <strong>obligatorio</strong> presentar:</p>
@@ -3801,8 +3807,7 @@ Actividades empresariales y minoristas
 <tr><th>Alcance</th><th>Honorario mensual</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Base</strong></td><td class="price">$950<br><small>Vigente hasta el 28/02/2027: $875</small></td></tr>
-<tr><td><strong>Integral</strong></td><td class="price">$1400<br><small>Vigente hasta el 28/02/2027: $1300</small></td></tr>
+<tr><td><strong>Membresía</strong></td><td class="price">$950<br><small>Vigente hasta el 28/02/2027: $875</small></td></tr>
 </tbody>
 </table>
 </div>
@@ -3814,10 +3819,11 @@ Actividades empresariales y minoristas
 <tr><th>Alcance</th><th>Honorario mensual</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Base</strong></td><td class="price">$1800<br><small>Vigente hasta el 28/02/2027: $1650</small></td></tr>
-<tr><td><strong>Integral</strong></td><td class="price">$2500<br><small>Vigente hasta el 28/02/2027: $2300</small></td></tr>
+<tr><td><strong>Membresía</strong></td><td class="price">$1800<br><small>Vigente hasta el 28/02/2027: $1650</small></td></tr>
 </tbody>
 </table>
+<p>La membresía incluye el cumplimiento mensual y los apoyos ordinarios. El cliente emite sus propias facturas y, si lo necesita, AIDN lo capacita para hacerlo.</p>
+<div class="info-box info"><p class="info-box-title">IVA en servicios médicos</p><p>Los servicios profesionales de médicos, cirujanos dentistas y médicos veterinarios prestados por personas físicas con título están exentos de IVA (art. 15, fracc. XIV, de la Ley del IVA y art. 41 de su Reglamento). Por ello, en esos honorarios no aplica el acreditamiento ni la opción del 7&#8239;%. Otros ingresos del consultorio pueden causar IVA y se evalúan aparte.</p></div>
 </div>
 
 <div class="subsection">
@@ -3827,8 +3833,7 @@ Actividades empresariales y minoristas
 <tr><th>Alcance</th><th>Honorario mensual</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Base</strong></td><td class="price">$1200<br><small>Vigente hasta el 28/02/2027: $1100</small></td></tr>
-<tr><td><strong>Integral</strong></td><td class="price">$2000<br><small>Vigente hasta el 28/02/2027: $1800</small></td></tr>
+<tr><td><strong>Membresía</strong></td><td class="price">$1200<br><small>Vigente hasta el 28/02/2027: $1100</small></td></tr>
 </tbody>
 </table>
 </div>
@@ -3840,8 +3845,7 @@ Actividades empresariales y minoristas
 <tr><th>Alcance</th><th>Honorario mensual</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Base</strong></td><td class="price">$1500<br><small>Vigente hasta el 28/02/2027: $1300</small></td></tr>
-<tr><td><strong>Integral</strong></td><td class="price">$2500<br><small>Vigente hasta el 28/02/2027: $2200</small></td></tr>
+<tr><td><strong>Membresía</strong></td><td class="price">$1500<br><small>Vigente hasta el 28/02/2027: $1300</small></td></tr>
 </tbody>
 </table>
 </div>
@@ -3865,7 +3869,7 @@ Servicios administrativos, legales y patrimoniales
 <td><strong>Constitución de nueva sociedad</strong></td>
 <td class="price">$9200<br><small>Vigente hasta el 28/02/2027: $8700</small></td>
 <td>
-<p><strong>Solución completa para constituir una empresa desde cero.</strong></p>
+<p><strong>Consultoría legal con enfoque mercantil, desde la administración y la planeación de empresas.</strong> Antes de protocolizar se analizan las particularidades de cada organización; no se usan formatos genéricos. Los gastos de fedatario y de registro son independientes.<br></p>
 <p style="margin-top:0.5rem;"><strong>Incluye:</strong></p>
 <ul class="scope-list">
 <li class="included"><strong>Análisis y asesoría de estructura societaria óptima:</strong> evaluación del tipo de sociedad mercantil más conveniente según las necesidades de la organización (S.&#8239;A., S.&#8239;P.&#8239;R., S. de R.&#8239;L., S. de C.&#8239;V., etc.).</li>
@@ -3879,7 +3883,7 @@ Servicios administrativos, legales y patrimoniales
 <td><strong>Actualización de estatutos de sociedad existente</strong></td>
 <td class="price">$8500<br><small>Vigente hasta el 28/02/2027: $7600</small></td>
 <td>
-<p><strong>Para sociedades que requieren modernizar o reformar sus estatutos sociales.</strong></p>
+<p><strong>Para organizaciones cuya constitución no acompañó AIDN.</strong> El análisis integral parte de cero para adaptar los estatutos a las necesidades y al contexto de la organización. Los gastos de fedatario y de registro son independientes.<br></p>
 <p style="margin-top:0.5rem;"><strong>Incluye:</strong></p>
 <ul class="scope-list">
 <li class="included"><strong>Revisión y análisis de estatutos actuales:</strong> evaluación del acta constitutiva vigente</li>
@@ -3889,10 +3893,11 @@ Servicios administrativos, legales y patrimoniales
 <p style="margin-top:0.5rem;font-size:0.9rem;font-style:italic;">$7327.59 + IVA (16 %) = $8500 (a partir del 1 de marzo de 2027)</p>
 </td>
 </tr>
+<tr><td><strong>Modificaciones menores de estatutos</strong></td><td class="price">Desde $3600</td><td>Para sociedades que AIDN ya atiende. El importe se confirma según el cambio. Los gastos de fedatario y de registro son independientes.</td></tr>
 <tr>
 <td><strong>Redacción de actas de sociedades mercantiles</strong></td>
 <td class="price">$1300<br><small>Vigente hasta el 28/02/2027: $1150</small></td>
-<td>Actas complementarias y modificaciones menores: cambios de domicilio, nombramientos o revocaciones, aumentos o disminuciones de capital simples, poderes y otras actas que no impliquen reformas integrales a estatutos. Para reformas mayores, véanse los servicios anteriores.</td>
+<td>Actas que no reforman estatutos: nombramientos o revocaciones, poderes, aumentos o disminuciones de capital variable y otros acuerdos de asamblea. Para reformas estatutarias, véanse los servicios anteriores.</td>
 </tr>
 <tr>
 <td><strong>Redacción de contratos legales</strong></td>
@@ -3979,12 +3984,12 @@ Servicios administrativos, legales y patrimoniales
 </thead>
 <tbody>
 <tr><td>Redacción de documentos</td><td class="price">$175<br><small>Vigente hasta el 28/02/2027: $150</small></td><td>Por cuartilla.</td></tr>
-<tr><td>Modificación patrimonial</td><td class="price">$200<br><small>Vigente hasta el 28/02/2027: $450</small></td><td>Solo cuando AIDN elabora la declaración anual.</td></tr>
+<tr><td>Modificación patrimonial</td><td class="price">$200<br><small>Vigente hasta el 28/02/2027: $450</small></td><td>Solo junto con la declaración anual del ejercicio anterior presentada por AIDN. Honorario simbólico.</td></tr>
 <tr><td>Declaración inicial</td><td class="price">$700<br><small>Vigente hasta el 28/02/2027: $600</small></td><td>Descarga, cálculo y presentación.</td></tr>
 <tr><td>Declaración final (baja)</td><td class="price">$350<br><small>Vigente hasta el 28/02/2027: $300</small></td><td>Costo unitario.</td></tr>
 </tbody>
 </table>
-<div class="info-box info"><p class="info-box-title">Modificación patrimonial: cuándo se presenta</p><p>La ley fija el mes de mayo de cada año (art. 33, fracc. II, de la Ley General de Responsabilidades Administrativas) e informa el ejercicio anterior. La declaración anual fiscal de personas físicas se presenta en abril (art. 150 LISR). Por política de AIDN, la modificación se presenta a partir del 2 de mayo y con la anual ya presentada, nunca antes.</p></div>
+<div class="info-box info"><p class="info-box-title">Declaraciones patrimoniales: requisito de información real</p><p>AIDN no elabora declaraciones patrimoniales sin información real y completa de ingresos.</p><p><strong>Modificación:</strong> se presenta en mayo de cada año (art. 33, fracc. II, de la Ley General de Responsabilidades Administrativas) e informa lo ocurrido del 1 de enero al 31 de diciembre del año anterior, conforme a las normas de llenado del formato. Por eso AIDN solo la elabora junto con la declaración anual fiscal de ese ejercicio, que se presenta en abril (art. 150 de la Ley del ISR), y a partir del 2 de mayo. Son conjuntas: se hacen las dos o no se elabora la patrimonial.</p><p><strong>Inicial y conclusión:</strong> reportan la situación a la fecha del hecho y requieren los ingresos reales que correspondan.</p><p>Quien solo busque cumplir el trámite sin informar datos reales no es candidato a este servicio.</p></div>
 
 </div><!-- /subsection -->
 </div><!-- /subsection -->
@@ -4011,7 +4016,7 @@ Servicios administrativos, legales y patrimoniales
 
 <div class="calc-section">
 <div id="seccion-calculadora">
-<div class="aidn-aviso"><p style="margin:0"><strong>Vigencia de honorarios.</strong> Los precios destacados aplican a partir del 1 de marzo de 2027. Hasta el 28 de febrero de 2027 se cobra el precio vigente indicado debajo de cada uno.</p></div>
+<div class="aidn-aviso"><p style="margin:0"><strong>Vigencia de honorarios.</strong> Los precios destacados aplican a partir del 1 de marzo de 2027. Hasta el 28 de febrero de 2027 se cobra el precio vigente indicado debajo de cada uno. Los acuerdos de precio preferencial de membresías individuales celebrados en 2026 se respetan durante 2027: a esas membresías no se les aplican las nuevas tarifas.</p></div>
 
 <div class="calc-wrapper" role="region" aria-label="Calculadora de Honorarios AIDN">
 
@@ -4057,16 +4062,12 @@ Servicios administrativos, legales y patrimoniales
         </div>
       </div>
 
-      <div class="calc-field" id="calc-field-alcance">
+      <div data-aidn-oculto class="calc-field" id="calc-field-alcance">
         <label class="calc-label">Alcance del servicio</label>
         <div class="calc-toggle-wrap">
           <button class="calc-toggle-btn active" id="btn-base"
                    type="button">
             Base
-          </button>
-          <button class="calc-toggle-btn" id="btn-integral"
-                   type="button">
-            Integral
           </button>
         </div>
       </div>
@@ -4133,7 +4134,7 @@ Servicios administrativos, legales y patrimoniales
     <div class="calc-result">
 
       <div class="calc-pkg">
-        <span class="calc-pkg-label">Alcance recomendado</span>
+        <span class="calc-pkg-label">Tu membresía</span>
         <div class="calc-pkg-name" id="calc-pkg-name">Base</div>
         <div class="calc-pkg-desc" id="calc-pkg-desc">Cumplimiento fiscal mensual · Asesoría vía WhatsApp</div>
       </div>
@@ -4150,7 +4151,7 @@ Servicios administrativos, legales y patrimoniales
       <div class="calc-scope" id="calc-scope"></div>
 
       <div class="calc-note" id="calc-note">
-        <strong>Nota:</strong> Precios estimados, no definitivos. Si la carga de trabajo del cliente excede la contemplada en esta calculadora, no le aplican las membresías aquí mostradas: la membresía se reconfigura al elaborar el contrato. La cotización definitiva se confirma en la sesión diagnóstica.
+        <strong>Nota:</strong> Precios estimados, no definitivos. Lo que exceda el alcance de la membresía se cotiza de manera independiente. Los acuerdos de precio preferencial de membresías individuales celebrados en 2026 se respetan durante 2027: a esas membresías no se les aplican las nuevas tarifas. La cotización definitiva se confirma en la sesión diagnóstica.
       </div>
 
     </div><!-- /calc-result -->
@@ -4189,7 +4190,7 @@ Servicios administrativos, legales y patrimoniales
 <p><strong>Miembro:</strong> persona física con una membresía fiscal vigente y al corriente. Recibe los apoyos incluidos, sin importar su antigüedad.</p>
 <p><strong>Externo:</strong> quien no cumple la definición de Cliente. Le corresponde la tarifa «Externos». Un miembro nuevo puede ser externo para las tarifas por antigüedad.</p>
 <p><strong>Cliente activo:</strong> quien tiene un servicio en curso, con cualquier antigüedad.</p></div>
-<p>Todo servicio se factura.</strong> La factura se emite en el momento del pago, sea anticipo o liquidación final. No hay servicios sin registro.</p>
+<p>A partir del 1 de marzo de 2027, los servicios fiscales periódicos funcionan como membresía: incluye los apoyos ordinarios, sin cobro por trámite. Lo que exceda su alcance se cotiza de manera independiente con cada cliente.</p><p>Los acuerdos de precio preferencial de membresías individuales celebrados en 2026 se respetan durante 2027: a esas membresías no se les aplican las nuevas tarifas.</p><p><strong>Todo servicio se factura.</strong> La factura se emite en el momento del pago, sea anticipo o liquidación final. No hay servicios sin registro.</p>
 <p style="line-height:1.8;margin-bottom:1.2rem;">En todo acuerdo o propuesta de servicio, AIDN señala el <strong>precio vigente</strong> al momento de la evaluación: sin descuentos y con <strong>IVA incluido</strong>. Las tarifas preferenciales —incluida la tarifa «Clientes» descrita en este catálogo— aplican exclusivamente a <strong>quienes cumplen la definición de Cliente</strong>; quien evalúa un servicio por primera vez parte siempre del precio de lista.</p>
 <div class="info-box premium">
  <p class="info-box-title">Métodos de pago aceptados</p>
@@ -4201,7 +4202,7 @@ Servicios administrativos, legales y patrimoniales
 <ul class="policy-list" style="list-style:none;padding:0;margin:1.2rem 0;">
  <li style="padding:0.5rem 0 0.5rem 1.8rem;position:relative;line-height:1.7;"><strong>Momento de pago:</strong> los honorarios se liquidan a la entrega final, salvo que aplique anticipo. Externos: 50 % de anticipo en todos los trabajos. Clientes activos: 50 % en trabajos superiores a $2000.</li>
  <li style="padding:0.5rem 0 0.5rem 1.8rem;position:relative;line-height:1.7;"><strong>Asesoría fiscal · Sesiones adicionales (personas físicas):</strong> la primera es sin costo. Las posteriores sobre la misma temática cuestan $750 hasta el 28 de febrero de 2027; a partir del 1 de marzo, $900 para quien no es miembro y sin costo para miembros. A las personas morales, AIDN solo les presta servicios de Strategy y mercantiles, con cotización integral.</li>
- <li style="padding:0.5rem 0 0.5rem 1.8rem;position:relative;line-height:1.7;"><strong>Gestión de CFDI.</strong> Hasta el 28 de febrero de 2027, la reemisión o cancelación cuesta $80 por evento, y cada factura adicional en RESICO, de la décima a la vigésima, $50. A partir del 1 de marzo de 2027, estos cargos no aplican a los miembros. El alcance Integral de RESICO incluye hasta 20 facturas. En actividades empresariales y profesionales, el cliente emite sus propias facturas; con más de 20 al mes, AIDN lo capacita para que las elabore por su cuenta.</li>
+ <li style="padding:0.5rem 0 0.5rem 1.8rem;position:relative;line-height:1.7;"><strong>Gestión de CFDI.</strong> Hasta el 28 de febrero de 2027, la reemisión o cancelación cuesta $80 por evento, y cada factura adicional en RESICO, de la décima a la vigésima, $50. A partir del 1 de marzo de 2027, estos cargos no aplican a los miembros. La membresía de RESICO incluye hasta 20 facturas al mes. En actividades empresariales y profesionales, el cliente emite sus propias facturas; con más de 20 al mes, AIDN lo capacita para que las elabore por su cuenta.</li>
 </ul>
 </div>
 
@@ -4224,9 +4225,9 @@ Servicios administrativos, legales y patrimoniales
 </div>
 </details>
 <details class="tx-acc" id="taxes-gestiones">
-<summary>Gestiones extraordinarias y eficiencia operativa</summary>
+<summary>Alcance de la membresía y trabajos fuera de alcance</summary>
 <div class="tx-acc-body">
-<p style="line-height:1.8;margin-bottom:1rem;">El tiempo es el único recurso no renovable en esta relación. Las gestiones fuera de lo programado —reemisión de documentos, líneas de captura, solicitudes extraordinarias— tienen un cargo de <strong>$250 a partir del 1 de marzo de 2027 (hasta el 28 de febrero de 2027, $200)</strong>, liquidable al momento de la solicitud. Esta política no es un mecanismo de ingreso: es la única forma de garantizar que los compromisos con todos los clientes se cumplan a tiempo. Los apoyos incluidos en la membresía a partir del 1 de marzo de 2027 no generan este cargo.</p>
+<p>A partir del 1 de marzo de 2027, las gestiones ordinarias —reemisión de documentos, líneas de captura y actualizaciones— están incluidas en la membresía. Lo que quede fuera de su alcance se cotiza de manera independiente y se autoriza antes de realizarse. Hasta el 28 de febrero de 2027, las gestiones fuera de lo programado tienen un cargo de $200.</p>
 <p style="line-height:1.8;margin-bottom:1rem;">Las solicitudes de servicio y consulta se atienden dentro del horario operativo y con un motivo claro de negocio. El respeto a la agenda compartida es parte del acuerdo profesional desde el primer día.</p>
 <div class="info-box warning">
  <p class="info-box-title">⚠️ Carga administrativa</p>
@@ -4359,7 +4360,7 @@ Servicios administrativos, legales y patrimoniales
 </div>
 </div>
 </details>
-<details class="tx-acc" id="precios-2027"><summary>Honorarios a partir del 1 de marzo de 2027</summary><div class="tx-acc-body"><p>Precios en pesos, IVA incluido. Hasta el 28 de febrero de 2027 rigen los honorarios actuales. Los apoyos marcados como incluidos son para miembros. Las membresías fiscales son solo para personas físicas.</p><h4>RESICO, al mes</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Profesionales Base</td><td style="text-align:right;white-space:nowrap">$700</td></tr><tr><td>Profesionales Integral</td><td style="text-align:right;white-space:nowrap">$1050</td></tr><tr><td>Permanencia, desde el mes 25</td><td style="text-align:right;white-space:nowrap">$550</td></tr><tr><td>Salud Base</td><td style="text-align:right;white-space:nowrap">$1400</td></tr><tr><td>Salud Integral</td><td style="text-align:right;white-space:nowrap">$2150</td></tr><tr><td>Sector primario, clientes (anual)<br><small>Pago anual; solo personas físicas</small></td><td style="text-align:right;white-space:nowrap">$4100</td></tr><tr><td>Sector primario, externos (anual)<br><small>Pago anual; solo personas físicas</small></td><td style="text-align:right;white-space:nowrap">$6400</td></tr></tbody></table></div><h4>Actividad empresarial y minoristas, al mes</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Actividad empresarial Base</td><td style="text-align:right;white-space:nowrap">$950</td></tr><tr><td>Actividad empresarial Integral</td><td style="text-align:right;white-space:nowrap">$1400</td></tr><tr><td>Salud Base</td><td style="text-align:right;white-space:nowrap">$1800</td></tr><tr><td>Salud Integral</td><td style="text-align:right;white-space:nowrap">$2500</td></tr><tr><td>Minoristas Base</td><td style="text-align:right;white-space:nowrap">$1200</td></tr><tr><td>Minoristas Integral</td><td style="text-align:right;white-space:nowrap">$2000</td></tr><tr><td>Hoteles y mueblerías Base</td><td style="text-align:right;white-space:nowrap">$1500</td></tr><tr><td>Hoteles y mueblerías Integral</td><td style="text-align:right;white-space:nowrap">$2500</td></tr></tbody></table></div><h4>Sueldos y salarios, anual</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Declaración, clientes<br><small>Incluye empleador adicional</small></td><td style="text-align:right;white-space:nowrap">$650</td></tr><tr><td>Declaración, externos<br><small>Incluye empleador adicional</small></td><td style="text-align:right;white-space:nowrap">$850</td></tr><tr><td>Empleador adicional, clientes</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Empleador adicional, externos</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr></tbody></table></div><h4>Apoyos para miembros</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Factura adicional dentro de 20<br><small>Miembros; dentro del alcance</small></td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Reemisión o cancelación de CFDI</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Sesión adicional de asesoría<br><small>Miembros; dudas ordinarias</small></td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Actualizar actividades</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Actualizar domicilio</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Constancia de situación fiscal</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr></tbody></table></div><h4>Externos y extraordinarios</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Sesión adicional, externos</td><td style="text-align:right;white-space:nowrap">$900</td></tr><tr><td>Constancia, público</td><td style="text-align:right;white-space:nowrap">$50</td></tr><tr><td>Actualizar actividades, externos</td><td style="text-align:right;white-space:nowrap">$300</td></tr><tr><td>Actualizar domicilio, externos</td><td style="text-align:right;white-space:nowrap">$300</td></tr><tr><td>Gestión extraordinaria, desde<br><small>Se cotiza antes</small></td><td style="text-align:right;white-space:nowrap">$250</td></tr></tbody></table></div><h4>IMSS</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Modalidad 10, evaluación e inscripción</td><td style="text-align:right;white-space:nowrap">$600</td></tr><tr><td>Líneas M10, 12 meses, miembros</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Líneas M10, 12 meses, sin membresía</td><td style="text-align:right;white-space:nowrap">$1800</td></tr><tr><td>Líneas M10, mensual, miembros</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Líneas M10, mensual, sin membresía</td><td style="text-align:right;white-space:nowrap">$175</td></tr></tbody></table></div><h4>Cotización aparte: estrategia y administración</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Diagnóstico de 40 minutos</td><td style="text-align:right;white-space:nowrap">Sin costo</td></tr><tr><td>Evaluación organizacional, desde</td><td style="text-align:right;white-space:nowrap">$9000</td></tr><tr><td>Proyecto estratégico, desde</td><td style="text-align:right;white-space:nowrap">$45&#8239;000</td></tr><tr><td>Acompañamiento Hoshin, al mes, desde</td><td style="text-align:right;white-space:nowrap">$15&#8239;000</td></tr><tr><td>Arranque Ruta del Emprendedor</td><td style="text-align:right;white-space:nowrap">$6500</td></tr></tbody></table></div><h4>Cotización aparte: legal y patrimonial</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Constitución de sociedad</td><td style="text-align:right;white-space:nowrap">$9200</td></tr><tr><td>Actualización de estatutos<br><small>Hasta el 28/02/2027: $7600</small></td><td style="text-align:right;white-space:nowrap">$8500</td></tr><tr><td>Actas</td><td style="text-align:right;white-space:nowrap">$1300</td></tr><tr><td>Contratos, desde</td><td style="text-align:right;white-space:nowrap">$800</td></tr><tr><td>Redacción, por cuartilla</td><td style="text-align:right;white-space:nowrap">$175</td></tr><tr><td>Declaración patrimonial inicial</td><td style="text-align:right;white-space:nowrap">$700</td></tr><tr><td>Declaración patrimonial final</td><td style="text-align:right;white-space:nowrap">$350</td></tr><tr><td>Modificación patrimonial<br><small>Solo si AIDN elabora la anual del ejercicio que se informa; desde el 2 de mayo</small></td><td style="text-align:right;white-space:nowrap">$200</td></tr></tbody></table></div></div></details>
+<details class="tx-acc" id="precios-2027"><summary>Honorarios a partir del 1 de marzo de 2027</summary><div class="tx-acc-body"><p>Precios en pesos, IVA incluido. Hasta el 28 de febrero de 2027 rigen los honorarios actuales. Los apoyos marcados como incluidos son para miembros. Las membresías fiscales son solo para personas físicas. Los acuerdos de precio preferencial de membresías individuales celebrados en 2026 se respetan durante 2027: a esas membresías no se les aplican las nuevas tarifas.</p><h4>RESICO, al mes</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Profesionales, membresía</td><td style="text-align:right;white-space:nowrap">$700</td></tr><tr><td>Permanencia, desde el mes 25</td><td style="text-align:right;white-space:nowrap">$550</td></tr><tr><td>Salud, membresía</td><td style="text-align:right;white-space:nowrap">$1400</td></tr><tr><td>Sector primario, clientes (anual)<br><small>Pago anual; solo personas físicas</small></td><td style="text-align:right;white-space:nowrap">$4100</td></tr><tr><td>Sector primario, externos (anual)<br><small>Pago anual; solo personas físicas</small></td><td style="text-align:right;white-space:nowrap">$6400</td></tr></tbody></table></div><h4>Actividad empresarial y minoristas, al mes</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Actividad empresarial, membresía</td><td style="text-align:right;white-space:nowrap">$950</td></tr><tr><td>Salud, membresía</td><td style="text-align:right;white-space:nowrap">$1800</td></tr><tr><td>Minoristas, membresía</td><td style="text-align:right;white-space:nowrap">$1200</td></tr><tr><td>Hoteles y mueblerías, membresía</td><td style="text-align:right;white-space:nowrap">$1500</td></tr></tbody></table></div><h4>Sueldos y salarios, anual</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Declaración, clientes<br><small>Incluye empleador adicional</small></td><td style="text-align:right;white-space:nowrap">$650</td></tr><tr><td>Declaración, externos<br><small>Incluye empleador adicional</small></td><td style="text-align:right;white-space:nowrap">$850</td></tr><tr><td>Empleador adicional, clientes</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Empleador adicional, externos</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr></tbody></table></div><h4>Apoyos para miembros</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Factura adicional dentro de 20<br><small>Miembros; dentro del alcance</small></td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Reemisión o cancelación de CFDI</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Sesión adicional de asesoría<br><small>Miembros; dudas ordinarias</small></td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Actualizar actividades</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Actualizar domicilio</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Constancia de situación fiscal</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr></tbody></table></div><h4>Personas sin membresía</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Sesión adicional, externos</td><td style="text-align:right;white-space:nowrap">$900</td></tr><tr><td>Constancia, público</td><td style="text-align:right;white-space:nowrap">$50</td></tr><tr><td>Actualizar actividades, externos</td><td style="text-align:right;white-space:nowrap">$300</td></tr><tr><td>Actualizar domicilio, externos</td><td style="text-align:right;white-space:nowrap">$300</td></tr></tbody></table></div><h4>IMSS</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Modalidad 10, evaluación e inscripción</td><td style="text-align:right;white-space:nowrap">$600</td></tr><tr><td>Líneas M10, 12 meses, miembros</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Líneas M10, 12 meses, sin membresía</td><td style="text-align:right;white-space:nowrap">$1800</td></tr><tr><td>Líneas M10, mensual, miembros</td><td style="text-align:right;white-space:nowrap">Incluido</td></tr><tr><td>Líneas M10, mensual, sin membresía</td><td style="text-align:right;white-space:nowrap">$175</td></tr></tbody></table></div><h4>Cotización aparte: estrategia y administración</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Diagnóstico de 40 minutos</td><td style="text-align:right;white-space:nowrap">Sin costo</td></tr><tr><td>Evaluación organizacional, desde</td><td style="text-align:right;white-space:nowrap">$9000</td></tr><tr><td>Proyecto estratégico, desde</td><td style="text-align:right;white-space:nowrap">$45&#8239;000</td></tr><tr><td>Acompañamiento Hoshin, al mes, desde</td><td style="text-align:right;white-space:nowrap">$15&#8239;000</td></tr><tr><td>Arranque Ruta del Emprendedor</td><td style="text-align:right;white-space:nowrap">$6500</td></tr></tbody></table></div><h4>Cotización aparte: legal y patrimonial</h4><div style="overflow-x:auto"><table style="width:100%;text-align:left"><tbody><tr><td>Constitución de sociedad</td><td style="text-align:right;white-space:nowrap">$9200</td></tr><tr><td>Actualización de estatutos (constitución sin AIDN)<br><small>Hasta el 28/02/2027: $7600</small></td><td style="text-align:right;white-space:nowrap">$8500</td></tr><tr><td>Modificaciones menores de estatutos, desde<br><small>Sociedades que AIDN ya atiende</small></td><td style="text-align:right;white-space:nowrap">$3600</td></tr><tr><td>Actas</td><td style="text-align:right;white-space:nowrap">$1300</td></tr><tr><td>Contratos, desde</td><td style="text-align:right;white-space:nowrap">$800</td></tr><tr><td>Redacción, por cuartilla</td><td style="text-align:right;white-space:nowrap">$175</td></tr><tr><td>Declaración patrimonial inicial</td><td style="text-align:right;white-space:nowrap">$700</td></tr><tr><td>Declaración patrimonial final</td><td style="text-align:right;white-space:nowrap">$350</td></tr><tr><td>Modificación patrimonial<br><small>Solo si AIDN elabora la anual del ejercicio que se informa; desde el 2 de mayo</small></td><td style="text-align:right;white-space:nowrap">$200</td></tr></tbody></table></div></div></details>
 <details class="tx-acc" id="aviso-privacidad"><summary>Aviso de privacidad integral</summary><div class="tx-acc-body"><p><strong>AIDN Strategic Consulting</strong> · Última actualización: 1 de enero de 2027</p><h4>1. Responsable de tus datos personales</h4><p><strong>Saúl Dávila Pantoja</strong>, persona física, que opera con el nombre comercial <strong>AIDN Strategic Consulting</strong> (en adelante, «AIDN»), es el responsable del tratamiento y protección de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (la «Ley»).</p><ul><li><strong>Maestría en Administración con acentuación en Planeación Estratégica</strong>, Universidad Ciudadana de Nuevo León. Cédula profesional 14051498.</li><li>Licenciatura como Contador Público, Universidad Autónoma de Nuevo León. Cédula profesional 3396109.</li></ul><ul><li><strong>Domicilio para oír y recibir notificaciones y solicitudes:</strong> Calle Constitución sin número, colonia Centro, Galeana, Nuevo León, C. P. 67850, México.</li><li><strong>Correo electrónico:</strong> sauldavila@aidnstrategic.com</li><li><strong>Teléfono para llamadas:</strong> +52 81 4985 6949</li><li><strong>WhatsApp:</strong> +52 81 1063 2844</li><li><strong>Sitio web:</strong> https://aidnstrategic.com</li></ul><p>Este aviso aplica a visitantes del sitio, prospectos, clientes, representantes de clientes y personas cuyos datos nos entreguen para prestar un servicio.</p><h4>2. Datos personales que tratamos</h4><p>Solo recabamos los datos necesarios para el servicio que solicitas.</p><div style="overflow-x:auto"><table class="aidn-av"><thead><tr><th>Categoría</th><th>Datos</th><th>Cuándo se recaban</th></tr></thead><tbody><tr><td>Identificación y contacto</td><td>Nombre, domicilio, teléfono, correo, firma, fecha de nacimiento, identificación oficial</td><td>Primer contacto y contratación</td></tr><tr><td>Fiscales</td><td>RFC, CURP, régimen, domicilio fiscal, constancia de situación fiscal, CFDI, archivos XML, declaraciones</td><td>Servicios fiscales</td></tr><tr><td>Financieros y patrimoniales</td><td>Ingresos, gastos, estados de cuenta, CLABE, comprobantes de pago, bienes, inversiones, deudas</td><td>Declaraciones, análisis financiero y cobranza</td></tr><tr><td>Laborales y profesionales</td><td>Ocupación, empleador, sueldo, puesto, título y cédula profesional</td><td>Sueldos y salarios, profesionales de la salud, consultoría</td></tr><tr><td>Seguridad social</td><td>Número de seguridad social, semanas cotizadas, salario base, beneficiarios y parentesco</td><td>Trámites ante el IMSS (Modalidad 10)</td></tr><tr><td>Autenticación</td><td>Contraseña del SAT, e.firma, certificado de sello digital, accesos a portales del IMSS</td><td>Solo si nos encargas gestiones que los requieran</td></tr><tr><td>Societarios y de la organización</td><td>Datos de socios, accionistas y representantes, actas, estatutos, contratos, organigramas, perfiles de puesto, información de colaboradores</td><td>Servicios legales, corporativos y de consultoría</td></tr><tr><td>Comunicaciones</td><td>Mensajes, correos, notas de sesiones y documentos que envíes</td><td>Durante toda la relación</td></tr></tbody></table></div><h5>Expedientes digitales y entrega de documentos</h5><p>Los expedientes de clientes se llevan en formato digital. Si tus documentos están en papel, en lo posible envíalos digitalizados a sauldavila@aidnstrategic.com o al WhatsApp de AIDN, y conserva los originales. No envíes contraseñas ni archivos de tu e.firma sin acordar antes un medio seguro. Los datos de salud se envían solo después de otorgar tu consentimiento por escrito.</p><h5>Datos personales sensibles</h5><p>Tratamos datos de <strong>salud</strong> en estos casos:</p><ul><li><strong>Inscripción al IMSS en Modalidad 10:</strong> el trámite se realiza en línea y capturamos las respuestas que la dependencia solicita, con base en la información real que tú proporcionas sobre tu salud o la de las personas que inscribes.</li><li><strong>Deducciones personales:</strong> los comprobantes de gastos médicos, dentales u hospitalarios, en cuanto revelen tu estado de salud.</li></ul><p>Antes de tratarlos recabaremos tu <strong>consentimiento expreso y por escrito</strong>, con firma autógrafa, electrónica u otro mecanismo de autenticación. No solicitamos datos sobre origen racial o étnico, información genética, creencias religiosas, filosóficas o morales, opiniones políticas ni preferencia sexual.</p><h5>Datos de terceros y de menores de edad</h5><p>Si nos entregas datos de otras personas (beneficiarios, dependientes, socios o colaboradores), declaras que cuentas con facultad para hacerlo y que les darás a conocer este aviso. Los datos de menores de edad solo se tratan cuando un trámite lo requiere y los proporciona quien ejerce la patria potestad o la tutela.</p><h4>3. Para qué usamos tus datos</h4><h5>Finalidades primarias (necesarias para la relación)</h5><ol><li>Atender tus solicitudes y verificar tu identidad.</li><li>Agendar y realizar la sesión diagnóstica.</li><li>Evaluar tu caso, elaborar propuestas y cotizaciones, y formalizar contratos.</li><li>Prestar los servicios contratados de consultoría estratégica, fiscales, de seguridad social, legales, corporativos y patrimoniales.</li><li>Presentar declaraciones y realizar los trámites que nos encargues ante el SAT, el IMSS u otras autoridades.</li><li>Facturar, cobrar y dar seguimiento a pagos.</li><li>Informarte sobre tu caso, vencimientos y requerimientos.</li><li>Integrar y conservar tu expediente y cumplir obligaciones legales, fiscales y contractuales.</li></ol><h5>Finalidades secundarias (voluntarias)</h5><p>Requieren tu consentimiento y no condicionan el servicio:</p><ol><li>Enviarte información, contenidos, invitaciones y propuestas sobre otros servicios de AIDN.</li><li>Solicitar tu opinión sobre el servicio recibido.</li><li>Elaborar casos de estudio y estadísticas con información disociada, que no permita identificarte.</li></ol><p>Para negarte, escribe «No acepto finalidades secundarias» al correo o WhatsApp indicados, desde el primer contacto o en cualquier momento.</p><p>No vendemos tus datos ni los usamos con fines políticos o electorales.</p><h4>4. Consentimiento</h4><ul><li><strong>Identificación y contacto:</strong> se entiende que consientes cuando este aviso está a tu disposición y no manifiestas oposición.</li><li><strong>Financieros y patrimoniales:</strong> requieren tu consentimiento expreso.</li><li><strong>Sensibles:</strong> requieren tu consentimiento expreso y por escrito.</li></ul><p>Se exceptúan los casos previstos en la Ley, entre ellos cuando una disposición jurídica lo permita o los datos sean necesarios para cumplir obligaciones de la relación jurídica entre tú y AIDN. Si pretendemos usar tus datos para una finalidad distinta, te pediremos un nuevo consentimiento.</p><h4>5. Proveedores, inteligencia artificial y transferencias</h4><h5>Proveedores que actúan por cuenta de AIDN</h5><div style="overflow-x:auto"><table class="aidn-av"><thead><tr><th>Proveedor</th><th>Uso</th></tr></thead><tbody><tr><td>Teltan</td><td>Servicio de internet</td></tr><tr><td>Telcel</td><td>Telefonía e internet móvil</td></tr><tr><td>Namecheap</td><td>Dominio del sitio y correo electrónico (Private Email)</td></tr><tr><td>GitHub</td><td>Alojamiento del sitio</td></tr><tr><td>Dropbox</td><td>Almacenamiento de expedientes digitales</td></tr><tr><td>WhatsApp</td><td>Mensajería y llamadas</td></tr><tr><td>Zoom</td><td>Videoconferencia</td></tr><tr><td>Claude, de Anthropic</td><td>Inteligencia artificial de apoyo al análisis de casos</td></tr><tr><td>Gemini, de Google</td><td>Inteligencia artificial de apoyo al análisis de casos</td></tr><tr><td>BBVA México</td><td>Servicios financieros: cobros y pagos</td></tr><tr><td>SAT</td><td>Facturación, de forma exclusiva</td></tr></tbody></table></div><p>La mayoría de nuestros proveedores tecnológicos tienen su sede fuera de México, por lo que pueden tratar o almacenar información en el extranjero.</p><h5>Uso de inteligencia artificial</h5><p>Las herramientas de inteligencia artificial pueden recibir información de tu caso <strong>sin tu nombre, RFC ni otros datos que te identifiquen</strong>. Esa información no se utiliza para entrenar los modelos. El criterio y las decisiones profesionales son de AIDN.</p><h5>Transferencias</h5><p>Podemos transferir tus datos, en la medida necesaria, a:</p><div style="overflow-x:auto"><table class="aidn-av"><thead><tr><th>Destinatario</th><th>Finalidad</th></tr></thead><tbody><tr><td>SAT, IMSS y otras autoridades</td><td>Presentar declaraciones y trámites, y atender requerimientos legales</td></tr><tr><td>Notarios, corredores y registros públicos</td><td>Constituir o modificar sociedades y formalizar actos que encargues</td></tr><tr><td>Instituciones financieras y de pago</td><td>Procesar pagos y aclaraciones</td></tr><tr><td>Autoridades judiciales o administrativas</td><td>Cumplir mandatos fundados y motivados, o ejercer y defender derechos</td></tr></tbody></table></div><p>Estas transferencias no requieren tu consentimiento por ubicarse en los supuestos del artículo 36 de la Ley. Cualquier transferencia distinta te será informada, con una opción para aceptarla o rechazarla, y solo se realizará si la aceptas expresamente; quien reciba los datos asumirá las mismas obligaciones que AIDN.</p><h4>6. Cómo limitar el uso o divulgación de tus datos</h4><p>Envía tu solicitud a sauldavila@aidnstrategic.com o al WhatsApp +52 81 1063 2844, con tu nombre, medio de contacto y el uso que deseas limitar. Para dejar de recibir propuestas basta responder «No propuestas». También puedes inscribirte en el Registro Público para Evitar Publicidad de la PROFECO.</p><h4>7. Derechos ARCO</h4><p>Puedes <strong>acceder</strong> a tus datos y conocer las condiciones de su tratamiento, <strong>rectificarlos</strong> si son inexactos o incompletos, <strong>cancelarlos</strong> y <strong>oponerte</strong> a su tratamiento en los casos que la Ley prevé.</p><h5>Cómo presentar tu solicitud</h5><p>Envíala a sauldavila@aidnstrategic.com o entrégala en el domicilio señalado en la sección 1. Saúl Dávila Pantoja es la persona encargada de atenderla. Debe contener:</p><ol><li>Tu nombre y un domicilio o medio para recibir la respuesta.</li><li>Copia de tu identificación y, si actúas mediante representante, los documentos que acrediten su identidad y representación.</li><li>Descripción clara de los datos involucrados (no es necesaria para solicitudes de acceso).</li><li>El derecho que deseas ejercer o lo que solicitas.</li><li>Cualquier elemento que ayude a localizar tus datos. Para rectificación, indica los cambios y anexa el soporte.</li></ol><h5>Plazos y entrega</h5><ul><li>Te comunicaremos la determinación en un máximo de <strong>20 días hábiles</strong> desde que recibamos la solicitud.</li><li>Si procede, la haremos efectiva dentro de los <strong>15 días hábiles</strong> siguientes a la respuesta.</li><li>Cada plazo puede ampliarse una sola vez por un periodo igual, cuando las circunstancias lo justifiquen.</li><li>El acceso se cumple mediante copias simples o documentos electrónicos, previa acreditación de tu identidad.</li></ul><p>El ejercicio de los derechos ARCO es gratuito; solo pueden cobrarse costos de reproducción, copias o envío conforme a la Ley.</p><h5>Adeudos</h5><p><strong>Un adeudo pendiente no limita tus derechos sobre tus datos personales.</strong> La retención de papeles de trabajo, cálculos internos o archivos de periodos con adeudo, prevista en las políticas de AIDN, no impide que accedas a tus datos personales ni que los rectifiques, canceles o te opongas a su tratamiento conforme a la Ley.</p><h5>Cancelación y casos de improcedencia</h5><p>La cancelación da lugar a un periodo de bloqueo y después a la supresión. Podemos negar total o parcialmente una solicitud, o conservar datos, en los supuestos de la Ley, por ejemplo por obligaciones legales o por un contrato vigente. Te explicaremos el motivo.</p><h4>8. Revocación del consentimiento</h4><p>Puedes revocar tu consentimiento en cualquier momento, sin efectos retroactivos, con el mismo procedimiento y plazos de la sección 7. La revocación puede impedir que sigamos prestando un servicio, y no procede respecto de datos que debamos conservar por obligación legal o contractual.</p><h4>9. Autoridad en materia de datos personales</h4><p>Si no recibes respuesta o no estás conforme con ella, puedes presentar una solicitud de protección de datos ante la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>, dentro de los 15 días hábiles siguientes a la respuesta, o a partir de que venza el plazo para responderte.</p><h4>10. Seguridad y confidencialidad</h4><p>Aplicamos medidas de seguridad administrativas, técnicas y físicas contra daño, pérdida, alteración, destrucción o uso no autorizado. Quienes intervienen en el tratamiento deben guardar confidencialidad, incluso al terminar la relación. Si una vulneración afecta de forma significativa tus derechos patrimoniales o morales, te lo informaremos de inmediato.</p><p><strong>Recomendación:</strong> no envíes contraseñas ni archivos de tu e.firma sin acordar antes un medio seguro.</p><h4>11. Cuánto tiempo conservamos tus datos</h4><div style="overflow-x:auto"><table class="aidn-av"><thead><tr><th>Información</th><th>Plazo</th></tr></thead><tbody><tr><td>Expedientes digitales de clientes que no regresan o abandonan el servicio</td><td>Se eliminan pasados cinco años</td></tr><tr><td>Firmas electrónicas, contraseñas del SAT y accesos al IMSS, si terminas formalmente la relación</td><td>Se eliminan de inmediato</td></tr><tr><td>Firmas electrónicas, contraseñas del SAT y accesos al IMSS, si dejas de atender tus asuntos con AIDN sin dar por terminada la relación</td><td>Si no regresas, se eliminan a los dos meses</td></tr><tr><td>Datos sobre adeudos o incumplimientos contractuales</td><td>Se eliminan pasados 72 meses desde el incumplimiento</td></tr><tr><td>Demás datos</td><td>El tiempo necesario para las finalidades descritas y las obligaciones legales</td></tr></tbody></table></div><p>Cuando corresponda, los datos se bloquean antes de suprimirse. Conserva tu propio respaldo de tus documentos y firmas electrónicas.</p><h4>12. Sitio web, cookies y servicios de terceros</h4><ul><li>El sitio no utiliza cookies propias, analítica ni publicidad. Guarda en tu navegador la preferencia de tema claro u oscuro.</li><li>Google Fonts y el reproductor de Spotify pueden recibir datos de tu conexión, como la dirección IP. Spotify puede usar cookies conforme a su política. Puedes bloquear este contenido desde tu navegador.</li><li>La Brújula Estratégica procesa tus respuestas en tu navegador; no se guardan ni se envían, salvo que tú decidas compartirlas por WhatsApp.</li><li>WhatsApp, Zoom y otras plataformas tienen además sus propias políticas de privacidad.</li></ul><h4>13. Cambios a este aviso</h4><p>Publicaremos cualquier cambio en la sección de aviso de privacidad de la página principal de https://aidnstrategic.com, con su fecha de actualización. A los clientes activos les avisaremos por correo o WhatsApp cuando el cambio sea sustancial.</p></div></details>
 
 </div>
@@ -4847,48 +4848,31 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       nombre:'RESICO · Profesionales y emprendedores',
       periodo:'POR MES', anual:true, usaCFDI:true,
       pkgs:[
-        { nombre:'Base',
-          desc:'Cumplimiento fiscal mensual · Nueve facturas incluidas · Asesoría vía WhatsApp',
-          precio:{cliente:600,externo:600}, desde:0, hasta:9, cfdiIncl:9,
+        { nombre:'Membresía',
+          desc:'Cumplimiento fiscal mensual · Hasta 20 facturas desde marzo de 2027 · Asesoría vía WhatsApp',
+          precio:{cliente:600,externo:600}, desde:0, hasta:20, cfdiIncl:9,
           scope:['Cumplimiento fiscal mensual con criterio de negocio',
                  'Asesoría directa vía WhatsApp: respuesta con contexto',
                  'Revisión y validación de facturas antes de que generen un problema',
                  'Facturas adicionales (de la décima a la vigésima): sin cargo desde marzo de 2027; hoy, $50 c/u'],
-          excl:['No incluye gestiones físicas ante autoridades'] },
-        { nombre:'Integral',
-          desc:'Cumplimiento y análisis de acreditamientos de IVA · Hasta 20 facturas incluidas',
-          precio:{cliente:900,externo:900}, desde:10, hasta:20, cfdiIncl:20,
-          scope:['Cumplimiento fiscal mensual con criterio de negocio',
-                 'Asesoría con visión de largo plazo: no solo el mes, sino lo que el mes construye',
-                 'Revisión y validación de facturas antes de que generen un problema',
-                 'Análisis de acreditamientos de IVA: recuperas lo que la ley te permite',
-                 'Hasta 20 facturas mensuales incluidas'],
           excl:['No incluye gestiones físicas ante autoridades'] }
       ],
-      nota:'Régimen ISR sobre ingreso bruto (del 1 % al 2.5 %). El IVA se determina mediante acreditamiento mensual, salvo que se elija la opción del 7 %.'
+      nota:'Régimen ISR sobre ingreso bruto (del 1 % al 2.5 %). IVA: tasa 0 %, opción del 7 % o tasa del 16 %, según la actividad y la evaluación de AIDN.'
     },
     resico_medico: {
       nombre:'RESICO · Médicos y dentistas',
       periodo:'POR MES', anual:true, usaCFDI:true,
       pkgs:[
-        { nombre:'Base',
+        { nombre:'Membresía',
           desc:'Cumplimiento mensual · De una a nueve facturas incluidas sin costo adicional',
-          precio:{cliente:1250,externo:1250}, desde:0, hasta:9, cfdiIncl:9,
+          precio:{cliente:1250,externo:1250}, desde:0, hasta:20, cfdiIncl:9,
           scope:['Cumplimiento fiscal mensual con criterio de negocio',
                  'Presentación de declaraciones con verificación de acuse',
                  'Validación de facturas: revisadas antes de que generen un problema',
                  'Facturas adicionales (de la décima a la vigésima): sin cargo desde marzo de 2027; hoy, $50 c/u'],
-          excl:['No incluye gestiones físicas ante autoridades'] },
-        { nombre:'Integral',
-          desc:'Cumplimiento, análisis de IVA y revisión de carga fiscal efectiva',
-          precio:{cliente:1900,externo:1900}, desde:10, hasta:20, cfdiIncl:20,
-          scope:['Cumplimiento fiscal mensual con criterio de negocio',
-                 'Análisis de acreditamientos de IVA: recuperas lo que la ley te permite',
-                 'Revisión de carga fiscal efectiva: lo que pagas y por qué',
-                 'Hasta 20 facturas mensuales incluidas'],
           excl:['No incluye gestiones físicas ante autoridades'] }
       ],
-      nota:'Requiere título profesional SEP y cédula profesional vigente. Ambos documentos son obligatorios para iniciar el servicio.'
+      nota:'Honorarios médicos, dentales y veterinarios: exentos de IVA. Requiere título profesional SEP y cédula profesional vigente. Ambos documentos son obligatorios para iniciar el servicio.'
     },
     resico_primario: {
       nombre:'RESICO · Sector primario',
@@ -4917,14 +4901,9 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       nombre:'Actividades empresariales y profesionales · General',
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
-        { nombre:'Base',    desc:'Cumplimiento fiscal mensual y procesamiento de archivos XML',
+        { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual y procesamiento de archivos XML',
           precio:{cliente:875,externo:875}, desde:0, hasta:99,
           scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML para ISR e IVA'],
-          excl:['El cliente emite sus propias facturas'] },
-        { nombre:'Integral', desc:'Cumplimiento y análisis de carga fiscal efectiva',
-          precio:{cliente:1300,externo:1300}, desde:0, hasta:99,
-          scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML',
-                 'Análisis de carga fiscal efectiva'],
           excl:['El cliente emite sus propias facturas'] }
       ],
       nota:'ISR sobre utilidad (ingresos menos gastos deducibles). Tarifa progresiva del art. 152 LISR: del 1.92 % al 35 %. El servicio fiscal comprende el procesamiento de archivos XML para el cumplimiento mensual.'
@@ -4933,15 +4912,9 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       nombre:'AEyP · Médicos y dentistas',
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
-        { nombre:'Base',    desc:'Cumplimiento fiscal mensual para profesionales de la salud',
+        { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual para profesionales de la salud',
           precio:{cliente:1650,externo:1650}, desde:0, hasta:99,
           scope:['Cumplimiento fiscal mensual','Procesamiento de facturas','Asesoría fiscal'],
-          excl:[] },
-        { nombre:'Integral', desc:'Cumplimiento y análisis integral de carga fiscal',
-          precio:{cliente:2300,externo:2300}, desde:0, hasta:99,
-          scope:['Cumplimiento fiscal mensual con criterio de negocio',
-                 'Análisis de deducciones AEyP (art. 103 LISR): base gravable optimizada dentro del marco legal',
-                 'Revisión de carga fiscal efectiva y comparativa RESICO / AEyP'],
           excl:[] }
       ],
       nota:'Requiere título y cédula profesional. En AEyP la base gravable es la utilidad: conviene cuando los gastos deducibles (equipo, renta, personal) son significativos y están bien documentados.'
@@ -4950,14 +4923,9 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       nombre:'AEyP · Minoristas (abarrotes, ropa, panaderías)',
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
-        { nombre:'Base',    desc:'Cumplimiento fiscal mensual',
+        { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual',
           precio:{cliente:1100,externo:1100}, desde:0, hasta:99,
           scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML'],
-          excl:['El cliente emite sus propias facturas'] },
-        { nombre:'Integral', desc:'Cumplimiento y análisis de carga fiscal',
-          precio:{cliente:1800,externo:1800}, desde:0, hasta:99,
-          scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML',
-                 'Análisis de carga fiscal efectiva'],
           excl:['El cliente emite sus propias facturas'] }
       ],
       nota:'Régimen de actividades empresariales. ISR sobre utilidad. El cliente emite sus propias facturas; AIDN procesa los archivos XML para el cumplimiento mensual.'
@@ -4966,14 +4934,9 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       nombre:'AEyP · Hoteles y mueblerías',
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
-        { nombre:'Base',    desc:'Cumplimiento fiscal mensual',
+        { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual',
           precio:{cliente:1300,externo:1300}, desde:0, hasta:99,
           scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML'],
-          excl:['El cliente emite sus propias facturas'] },
-        { nombre:'Integral', desc:'Cumplimiento y análisis de carga fiscal',
-          precio:{cliente:2200,externo:2200}, desde:0, hasta:99,
-          scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML',
-                 'Análisis de carga fiscal efectiva'],
           excl:['El cliente emite sus propias facturas'] }
       ],
       nota:'Actividades empresariales. El cliente emite sus propias facturas; AIDN gestiona el cumplimiento fiscal mensual mediante procesamiento de archivos XML.'
@@ -5101,7 +5064,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     const pkgs = data.pkgs;
     let pkg = pkgs[pkgs.length - 1];
     if (tieneAlcance) {
-      pkg = (alcance === 'integral') ? pkgs[1] : pkgs[0];
+      pkg = pkgs[0];
     } else if (reg === 'resico_primario') {
       pkg = (tipo === 'externo') ? pkgs[1] : pkgs[0];
     } else {
@@ -5150,7 +5113,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     if (periodEl)  periodEl.textContent = data.periodo + ' · DESDE EL 01/03/2027';
     if (noteEl) {
       let notaTxt = data.nota + ' Precios estimados, no definitivos. Si la carga de trabajo del cliente excede la contemplada en esta calculadora, no le aplican las membresías aquí mostradas: la membresía se reconfigura al elaborar el contrato.';
-      if (data.usaCFDI && cfdiIncl < 20) notaTxt += ' Las facturas adicionales (de la décima a la vigésima, $50 c/u) se suman al honorario y su cobro se refleja en la factura de honorarios (hasta el 28 de febrero de 2027).';
+      if (data.usaCFDI && cfdiIncl < 20) notaTxt += ' Hasta el 28 de febrero de 2027, de la décima a la vigésima factura se cobran $50 c/u, que se suman al honorario.';
       noteEl.innerHTML = '<strong>Nota:</strong> ' + notaTxt; /* datos internos */
     }
 
