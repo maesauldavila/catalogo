@@ -1,10 +1,10 @@
-# Catálogo de servicios 2026 · AIDN Strategic Consulting
+# Catálogo de servicios 2027 · AIDN Strategic Consulting
 
 [![Estado](https://img.shields.io/badge/estado-activo-success.svg)]()
 [![Licencia](https://img.shields.io/badge/licencia-propietaria-red.svg)]()
-[![Versión](https://img.shields.io/badge/versión-2026.10%20(v15)-blue.svg)]()
+[![Versión](https://img.shields.io/badge/versión-2027.01%20(v16)-blue.svg)]()
 
-> Catálogo de consultoría estratégica y servicios fiscales de AIDN Strategic Consulting, con dos herramientas interactivas propias: la **Brújula Estratégica** y la **Calculadora de Honorarios**.
+> Catálogo de consultoría estratégica y servicios fiscales de AIDN Strategic Consulting, con dos herramientas interactivas propias: la **Brújula Estratégica** y la **Calculadora de membresía**.
 
 **Sitio oficial:** [aidnstrategic.com](https://aidnstrategic.com)
 
@@ -13,6 +13,7 @@
 ## Contenido
 
 - [Qué es este proyecto](#qué-es-este-proyecto)
+- [Vigencia 2027](#vigencia-2027)
 - [Herramientas interactivas protegidas](#herramientas-interactivas-protegidas)
 - [Propiedad intelectual](#propiedad-intelectual)
 - [Restricciones de uso](#restricciones-de-uso)
@@ -39,6 +40,23 @@ Un catálogo de archivo único (HTML, CSS y JavaScript sin dependencias de compi
 
 ---
 
+## Vigencia 2027
+
+| Concepto | Desde |
+|---|---|
+| Opción de IVA al 7 % y tasas de ISR 2027 para personas físicas en RESICO | 1 de enero de 2027 |
+| Aviso de privacidad integral actualizado | 1 de enero de 2027 |
+| Nuevos honorarios | 1 de marzo de 2027 |
+| Membresía fiscal: apoyos ordinarios incluidos, sin cobro por trámite | 1 de marzo de 2027 |
+
+- Hasta el **28 de febrero de 2027** se cobran los honorarios vigentes, que el catálogo muestra debajo de cada precio nuevo.
+- Los acuerdos de precio preferencial de membresías individuales celebrados en 2026 se respetan durante 2027.
+- Las membresías fiscales son solo para personas físicas. Lo que exceda su alcance se cotiza de manera independiente.
+
+Las cifras y condiciones completas están en el [sitio oficial](https://aidnstrategic.com), que es la referencia vigente.
+
+---
+
 ## Herramientas interactivas protegidas
 
 ### Brújula Estratégica
@@ -55,13 +73,13 @@ Cuestionario de madurez estratégica de 12 preguntas en cuatro dimensiones (aná
 - El diseño visual y la interacción del componente (radar, progreso, resultados).
 - La denominación «Brújula Estratégica» como nombre de esta herramienta de AIDN.
 
-### Calculadora de Honorarios
+### Calculadora de membresía
 
-Estimador de honorarios de AIDN Taxes por régimen, alcance, volumen de facturas y tipo de solicitante.
+Estimador de la membresía fiscal de AIDN Taxes por régimen, volumen de facturas y tipo de solicitante. Muestra el honorario que aplica desde el 1 de marzo de 2027 y el vigente hasta el 28 de febrero.
 
 **Elementos protegidos:**
 
-- Las tablas de tarifas por régimen y alcance, y su organización.
+- Las tablas de tarifas por régimen y perfil, y su organización.
 - Las reglas de cálculo: facturas adicionales, tarifa extraordinaria de permanencia, empleadores adicionales y combinaciones de servicios IMSS.
 - La descripción de alcances, exclusiones y notas por servicio.
 - La lógica y el diseño de la interfaz del componente.
@@ -83,7 +101,7 @@ Estimador de honorarios de AIDN Taxes por régimen, alcance, volumen de facturas
 - Textos, estructura de servicios, políticas y criterios de la firma
 - Marco filosófico: misión, visión y valores
 
-**© 2026 AIDN Strategic Consulting. Todos los derechos reservados.**
+**© 2026–2027 AIDN Strategic Consulting. Todos los derechos reservados.**
 
 ### Autoría del diseño y del código
 
@@ -91,7 +109,7 @@ Estimador de honorarios de AIDN Taxes por régimen, alcance, volumen de facturas
 - Arquitectura de información, diseño visual y sistema de componentes
 - Textos, algoritmos y bases de datos de las herramientas (véase la sección anterior)
 
-**© 2026 MAE Saúl Dávila Pantoja. Todos los derechos reservados.**
+**© 2026–2027 MAE Saúl Dávila Pantoja. Todos los derechos reservados.**
 
 ---
 
@@ -103,7 +121,7 @@ Estimador de honorarios de AIDN Taxes por régimen, alcance, volumen de facturas
 2. Clonar, copiar o replicar el catálogo para otro despacho o firma.
 3. Usar la marca, el logotipo o la identidad de AIDN en proyectos propios o de terceros.
 4. **Extraer, replicar o reimplementar la lógica de la Brújula Estratégica** (preguntas, cálculo, umbrales, catálogo de herramientas, reglas de recomendación o textos de lectura) para crear un diagnóstico igual o equivalente.
-5. **Extraer, replicar o reimplementar la Calculadora de Honorarios** o sus tablas de tarifas para cotizar, ofrecer o publicar servicios propios o de terceros.
+5. **Extraer, replicar o reimplementar la Calculadora de membresía** o sus tablas de tarifas para cotizar, ofrecer o publicar servicios propios o de terceros.
 6. **Incrustar, enmarcar o reproducir** la Brújula o la Calculadora en otros sitios, aplicaciones o documentos, ya sea mediante código, iframe, captura automatizada o copia de su contenido.
 7. Usar rastreo o extracción automatizada masiva del contenido, o usarlo para entrenar, ajustar o alimentar sistemas de inteligencia artificial con fines comerciales.
 8. Crear obras derivadas con fines comerciales, vender o sublicenciar el diseño o las herramientas.
@@ -132,7 +150,7 @@ Obra bajo licencia propietaria. Uso de referencia únicamente.
 **Este proyecto no está bajo una licencia de código abierto.**
 
 ```
-Copyright © 2026 AIDN Strategic Consulting y MAE Saúl Dávila Pantoja
+Copyright © 2026-2027 AIDN Strategic Consulting y MAE Saúl Dávila Pantoja
 
 LICENCIA PROPIETARIA · CATÁLOGO DE SERVICIOS Y HERRAMIENTAS INTERACTIVAS
 
@@ -140,7 +158,7 @@ Todos los derechos reservados. Sin autorización escrita no se permite:
 - Uso comercial por terceros
 - Redistribución, clonación o incrustación
 - Uso de la marca AIDN
-- Reimplementación de la Brújula Estratégica o de la Calculadora de Honorarios
+- Reimplementación de la Brújula Estratégica o de la Calculadora de membresía
 - Obras derivadas para competidores
 - Extracción automatizada masiva
 
@@ -172,8 +190,10 @@ Para que la protección sea clara y exigible, se precisa lo que **sí** y lo que
 - El sitio no utiliza *cookies* propias ni herramientas de analítica o publicidad.
 - Solo recuerda en el navegador la preferencia de tema (claro u oscuro); ese dato no llega a AIDN.
 - **La Brújula Estratégica procesa las respuestas en el navegador del usuario: no las guarda ni las envía a ningún servidor.** Solo se comparten si la persona decide abrir WhatsApp.
-- **La Calculadora de Honorarios opera también en el navegador** y no envía los datos que se capturan.
+- **La Calculadora de membresía opera también en el navegador** y no envía los datos que se capturan.
 - Algunos elementos los sirven terceros (Google Fonts y Spotify) y pueden recibir datos de la conexión, como la dirección IP.
+
+El tratamiento de datos personales de clientes y prospectos se rige por el [Aviso de privacidad integral](https://aidnstrategic.com/#aviso-privacidad) (última actualización: 1 de enero de 2027).
 
 ---
 
@@ -183,7 +203,7 @@ Para que la protección sea clara y exigible, se precisa lo que **sí** y lo que
 - **Diseño adaptable** de pantallas pequeñas a monitores grandes, con tema claro y oscuro.
 - **Accesibilidad:** enlace de salto al contenido, foco visible, objetivos táctiles de al menos 44 px y respeto de la preferencia de movimiento reducido.
 - **SEO:** metadatos completos, Open Graph, Twitter Cards, URL canónica y datos estructurados (Schema.org).
-- **PWA:** manifiesto y colores de tema.
+- **Íconos y tema:** favicons, íconos para móvil y color de tema.
 - **Seguridad:** política de seguridad de contenido (CSP) declarada.
 - **Impresión:** estilos específicos; los acordeones se despliegan al imprimir.
 - **Navegadores:** versiones modernas de Chrome, Edge, Firefox y Safari. Se emplean funciones recientes de CSS, por lo que se recomiendan versiones actualizadas (por ejemplo, Firefox 121 o superior).
@@ -194,11 +214,14 @@ Para que la protección sea clara y exigible, se precisa lo que **sí** y lo que
 ## Estructura del proyecto
 
 ```
-catalogo-aidn-2026/
+catalogo/
 │
 ├── index.html                  # Catálogo completo (archivo único)
 ├── README.md                   # Este documento
 ├── LICENSE.txt                 # Licencia propietaria
+├── CNAME                       # Dominio: aidnstrategic.com
+├── robots.txt                  # Indicaciones para buscadores
+├── sitemap.xml                 # Mapa del sitio
 │
 ├── favicon.ico
 ├── favicon-16x16.png
@@ -206,9 +229,7 @@ catalogo-aidn-2026/
 ├── apple-touch-icon.png
 ├── android-chrome-192x192.png
 ├── android-chrome-512x512.png
-├── banner.og-aidn.png          # Imagen Open Graph (1280×640)
-│
-└── site.webmanifest            # Manifiesto PWA
+└── banner.og-aidn.png          # Imagen para compartir (Open Graph)
 ```
 
 ---
@@ -281,20 +302,29 @@ Escribe a **sauldavila@aidnstrategic.com** con el asunto «Reporte de uso indebi
 
 ## Historial de cambios
 
+### 2027.01 · v16 (1 de enero de 2027)
+
+- Catálogo 2027: honorarios nuevos a partir del 1 de marzo, con el precio vigente hasta el 28 de febrero como referencia.
+- La calculadora pasa a ser **Calculadora de membresía**.
+- Membresía fiscal con apoyos ordinarios incluidos.
+- RESICO personas físicas: opción de IVA al 7 % y tasas de ISR mensuales, anuales y trimestrales.
+- Aviso de privacidad integral.
+- README actualizado a 2027.
+
 ### 2026.10 · v15 (26 de octubre de 2026)
 
 - Corrección del desborde de los botones de respuesta y de la marca de dimensión completada de la Brújula en pantallas móviles.
-- README actualizado: protección específica de la Brújula Estratégica y de la Calculadora de Honorarios, alcance de la protección y elementos de terceros.
+- README actualizado: protección específica de la Brújula Estratégica y de la Calculadora de membresía, alcance de la protección y elementos de terceros.
 
 ### Versiones previas (2026)
 
-- Incorporación de la Brújula Estratégica y de la Calculadora de Honorarios.
+- Incorporación de la Brújula Estratégica y de la Calculadora de membresía.
 - Sección de Hoshin Kanri, bloque de capital humano y resiliencia, Ruta del Emprendedor y lista de reproducción oficial.
 - Condiciones del servicio fiscal en acordeones y nota de privacidad.
 - Catálogo inicial de servicios 2026.
 
 ---
 
-**© 2026 AIDN Strategic Consulting y MAE Saúl Dávila Pantoja · Todos los derechos reservados**
+**© 2026–2027 AIDN Strategic Consulting y MAE Saúl Dávila Pantoja · Todos los derechos reservados**
 
-**Última actualización:** octubre de 2026 · **Versión del documento:** 2026.10 · **Mantenedor:** MAE Saúl Dávila Pantoja
+**Última actualización:** 1 de enero de 2027 · **Versión del documento:** 2027.01 · **Mantenedor:** MAE Saúl Dávila Pantoja
