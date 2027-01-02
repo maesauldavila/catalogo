@@ -203,7 +203,7 @@ El tratamiento de datos personales de clientes y prospectos se rige por el [Avis
 - **Diseño adaptable** de pantallas pequeñas a monitores grandes, con tema claro y oscuro.
 - **Accesibilidad:** enlace de salto al contenido, foco visible, objetivos táctiles de al menos 44 px y respeto de la preferencia de movimiento reducido.
 - **SEO:** metadatos completos, Open Graph, Twitter Cards, URL canónica y datos estructurados (Schema.org).
-- **Íconos y tema:** favicons, íconos para móvil y color de tema.
+- **PWA:** manifiesto, favicons, íconos para móvil y color de tema.
 - **Seguridad:** política de seguridad de contenido (CSP) declarada.
 - **Impresión:** estilos específicos; los acordeones se despliegan al imprimir.
 - **Navegadores:** versiones modernas de Chrome, Edge, Firefox y Safari. Se emplean funciones recientes de CSS, por lo que se recomiendan versiones actualizadas (por ejemplo, Firefox 121 o superior).
@@ -229,7 +229,8 @@ catalogo/
 ├── apple-touch-icon.png
 ├── android-chrome-192x192.png
 ├── android-chrome-512x512.png
-└── banner.og-aidn.png          # Imagen para compartir (Open Graph)
+├── banner.og-aidn.png          # Imagen para compartir (Open Graph)
+└── site.webmanifest            # Manifiesto PWA
 ```
 
 ---
@@ -309,7 +310,8 @@ Escribe a **sauldavila@aidnstrategic.com** con el asunto «Reporte de uso indebi
 - Membresía fiscal con apoyos ordinarios incluidos.
 - RESICO personas físicas: opción de IVA al 7 % y tasas de ISR mensuales, anuales y trimestrales.
 - Aviso de privacidad integral.
-- README actualizado a 2027.
+- Licencia propietaria y README actualizados a 2027.
+- Manifiesto del sitio e imagen para compartir servida desde aidnstrategic.com.
 
 ### 2026.10 · v15 (26 de octubre de 2026)
 
