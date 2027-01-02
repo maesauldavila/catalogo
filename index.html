@@ -436,22 +436,13 @@ body {
   0%,100%{ transform:scale(1); opacity:.8; }
   50%{ transform:scale(1.1); opacity:1; }
 }
-.separator-minor {
-  display:flex; align-items:center; gap:0; margin:2.2rem 0; opacity:.55;
-}
+
 .separator-minor::before,.separator-minor::after {
   content:''; flex:1; height:1px;
   background:linear-gradient(90deg,transparent,var(--border) 30%,var(--border) 70%,transparent);
 }
-[data-theme="dark"] .separator-minor::before,[data-theme="dark"] .separator-minor::after {
-  background:linear-gradient(90deg,transparent,rgba(255,255,255,.12) 30%,rgba(255,255,255,.12) 70%,transparent);
-}
-.separator-minor-diamond {
-  width:10px; height:10px; background:transparent;
-  border:1.5px solid var(--border); transform:rotate(45deg);
-  margin:0 .8rem; flex-shrink:0;
-  opacity:0; transition:border-color var(--t-base);
-}
+
+
 [data-theme="dark"] .separator-minor-diamond { border-color:rgba(255,255,255,.15); }
 
 /* ── RITMO DE SECCIONES ──────────────────────────────────────────
@@ -1122,12 +1113,11 @@ html[data-theme="dark"]  .aestrat-vertex-label { fill:white; }
 /* ── DIAMOND ── */
 @keyframes diamondEntrance{0%{transform:rotate(45deg) scale(0);opacity:0}70%{transform:rotate(45deg) scale(1.25);opacity:1}100%{transform:rotate(45deg) scale(1);opacity:1}}
 @keyframes diamondGlow{0%,100%{box-shadow:none}50%{box-shadow:0 0 8px rgba(3,180,214,.5)}}
-.separator-minor-diamond { opacity:0; transform:rotate(45deg) scale(0); }
+
 .separator-minor-diamond.diamond-visible { animation:diamondEntrance .4s var(--ease-spring) forwards,diamondGlow 1.2s ease-in-out .4s 1 forwards; }
 
 /* ── DARK MODE OVERRIDES para inline-style containers ── */
-[data-theme="dark"] div[style*="background: linear-gradient(135deg, #dbeafe, #e0f2fe)"],
-[data-theme="dark"] .hierarchy-box { background:linear-gradient(135deg,#1e3a5f,#2a4a6f) !important; }
+[data-theme="dark"] div[style*="background: linear-gradient(135deg, #dbeafe, #e0f2fe)"]{ background:linear-gradient(135deg,#1e3a5f,#2a4a6f) !important; }
 [data-theme="dark"] div[style*="background: linear-gradient(135deg, #dbeafe, #e0f2fe)"] h3,
 [data-theme="dark"] div[style*="background: linear-gradient(135deg, #dbeafe, #e0f2fe)"] p,
 [data-theme="dark"] div[style*="background: linear-gradient(135deg, #dbeafe, #e0f2fe)"] li,
@@ -1140,7 +1130,7 @@ html[data-theme="dark"]  .aestrat-vertex-label { fill:white; }
 
 /* ── PRINT ── */
 @media print {
-  .floating-buttons-container,.cta-section,.aidn-tech-hero,.mas-alla-hero-fused,.ruta-hero,.toc-container,.separator,.separator-minor{display:none !important}
+  .floating-buttons-container,.cta-section,.aidn-tech-hero,.mas-alla-hero-fused,.ruta-hero,.toc-container,.separator{display:none !important}
   body,.container,.content{background:white !important;color:#1f2937 !important;box-shadow:none !important}
   .header{background:white !important;border-bottom:3px solid #0c2a85;padding:1.5rem 2rem !important}
   .header h1,.header .subtitle,.header .tagline{color:#0c2a85 !important;text-shadow:none !important}
@@ -1384,7 +1374,7 @@ div[id],section[id]{scroll-margin-top:1.5rem}
   *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
   .sr,.sr.sr-visible{opacity:1 !important;transform:none !important;transition:none !important}
   .section-title::after{transform:scaleX(1) !important;transition:none !important}
-  .separator-minor-diamond,.separator-minor-diamond.diamond-visible{opacity:1 !important;transform:rotate(45deg) scale(1) !important;animation:none !important}
+  
   .calc-price-amount.shimmer-active .calc-num{animation:none !important;background:none !important;-webkit-text-fill-color:#fff !important}
   .footer-bill.bill-visible{animation:none !important;opacity:1 !important;transform:none !important}
   .footer-bill.bill-visible .footer-bill__icon{animation:none !important}
@@ -1579,44 +1569,35 @@ div[id],section[id]{scroll-margin-top:1.5rem}
 @media (max-width:1024px) { .fm-grid { grid-template-columns:repeat(2,1fr); } }
 @media (max-width:600px) { .fm-grid { grid-template-columns:1fr; } .bru-head-tools { width:100%; justify-content:space-between; } }
 </style>
-<style>
+<style id="aidn-ajustes">
 .aidn-cam{flex:1 1 16rem;border:3px solid transparent;border-radius:14px;padding:1rem;text-decoration:none;color:#fff!important;background:linear-gradient(#0c2a85,#0c2a85) padding-box,linear-gradient(90deg,#10b981,#03b4d6,#10b981,#03b4d6,#10b981) border-box;background-size:100% 100%,300% 100%;animation:aidn-giro 6s linear infinite}
-.aidn-cam strong{color:#fff}
 @keyframes aidn-giro{to{background-position:0 0,150% 0}}
-@media (prefers-reduced-motion:reduce){.aidn-cam{animation:none}}
-.aidn-herr{max-width:70rem;margin:1.25rem auto;padding:1rem 1.25rem;border-radius:12px;background:#0c2a85;text-align:left}
+@media (prefers-reduced-motion:reduce){
+.aidn-cam{animation:none}
+}
+.aidn-herr{padding:1rem 1.25rem;border-radius:12px;background:#0c2a85}
 .aidn-herr,.aidn-herr p,.aidn-herr strong{color:#fff!important}
-.aidn-herr .fila{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.6rem 0 0}
+.aidn-herr .fila{display:flex;flex-wrap:wrap}
 .aidn-herr .app{border:2px solid;border-radius:999px;padding:.25rem .75rem}
-.aidn-herr .tx .app{border-color:#10b981}.aidn-herr .st .app{border-color:#03b4d6}
-</style>
-<style>
-.aidn-aviso{max-width:70rem;padding:1rem 1.25rem;border:2px solid #03b4d6;border-radius:12px}
-.aidn-aviso,.aidn-herr{margin:1.25rem 1rem!important}
+.aidn-herr .tx .app{border-color:#10b981}
+.aidn-herr .st .app{border-color:#03b4d6}
+.aidn-aviso{padding:1rem 1.25rem;border:2px solid #03b4d6;border-radius:12px}
 #main .info-box{margin:1.25rem 0!important}
 #main nav[aria-label="Elige tu camino"] p{margin:1.25rem 0 0!important}
-#main nav[aria-label="Elige tu camino"] p a{color:inherit}
 .aidn-aviso p,.aidn-aviso ul,.aidn-herr p,#main .info-box p,#main .info-box ul,.tx-acc-body p,.tx-acc-body ul{margin:0 0 .75rem!important}
 .aidn-aviso>:last-child,.aidn-herr>:last-child,#main .info-box>:last-child,.tx-acc-body>:last-child{margin-bottom:0!important}
 .tx-acc-body h4{margin:1.25rem 0 .75rem}
 #main .section,#main .intro-section{margin-top:2.5rem!important;margin-bottom:3rem!important}
 .aidn-isr{width:100%;border-collapse:collapse;margin:0 0 .75rem}
 .aidn-isr th,.aidn-isr td{padding:.45rem .6rem;border-bottom:1px solid rgba(3,180,214,.45);text-align:left}
-</style>
-<style>
-#main .aidn-aviso,#main .aidn-herr,.aidn-aviso,.aidn-herr{margin:1.25rem 0!important;box-sizing:border-box;text-align:left}
-#main>.aidn-aviso,#main>.aidn-herr,.aidn-pie{margin:1.25rem 1rem!important}
+#main .aidn-aviso,#main .aidn-herr,.aidn-aviso,.aidn-herr{margin:1.25rem 0!important;text-align:left}
 #main>nav[aria-label="Elige tu camino"]{box-sizing:border-box;margin:1.25rem 0!important;padding:0 1rem!important;max-width:none!important}
 .aidn-accesos{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.25rem;padding:1rem;border-radius:14px;background:rgba(3,180,214,.1)}
 #main .aidn-accesos a{flex:1 1 16rem;display:flex;flex-direction:column;gap:.25rem;padding:.8rem 1rem;border:1px solid rgba(3,180,214,.7);border-radius:10px;text-align:center;text-decoration:none;color:inherit}
 .aidn-accesos span{font-size:.9rem;opacity:.85}
-#main .aidn-precios{text-align:center;margin:1rem 0 0!important}
 .aidn-privacidad{text-align:center;margin:1.25rem 1rem!important}
 a.aidn-boton{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;background:#0c2a85;color:#fff!important;border:2px solid #03b4d6;text-decoration:none;font-weight:600}
-</style>
-<style>
-.aidn-aviso,.aidn-herr{max-width:none!important;width:auto}
-.aidn-herr .fila{border:2px solid;border-radius:12px;padding:.75rem;margin-top:.75rem!important}
+.aidn-herr .fila{border:2px solid;border-radius:12px;margin-top:.75rem!important}
 #main .aidn-herr .fila.tx{border-color:#10b981;background:rgba(16,185,129,.18)}
 #main .aidn-herr .fila.st{border-color:#03b4d6;background:rgba(3,180,214,.18)}
 #main .aidn-herr .fila.tx>strong{color:#6ee7b7!important}
@@ -1625,57 +1606,42 @@ html:not([data-theme="dark"]) .price,html:not([data-theme="dark"]) .price small,
 html:not([data-theme="dark"]) .section-title,html:not([data-theme="dark"]) .section-title *,html:not([data-theme="dark"]) footer a,html:not([data-theme="dark"]) .footer a{color:#0e6b85!important}
 html:not([data-theme="dark"]) .footer-bill--green,html:not([data-theme="dark"]) .info-box-title[style*="059669"],html:not([data-theme="dark"]) [style*="color:#059669"],html:not([data-theme="dark"]) [style*="color: #059669"]{color:#046c4e!important}
 html[data-theme="dark"] .section-title,html[data-theme="dark"] .section-title *,html[data-theme="dark"] #main a:not([class]){color:#7dd3fc!important}
-</style>
-<style>
 html:not([data-theme="dark"]) .info-box-title[style*="6366f1"]{color:#4338ca!important}
 html[data-theme="dark"] [style*="#14338F"]:not([style*="background"]){color:#93c5fd!important}
 html[data-theme="dark"] [style*="059669"]:not([style*="background"]),html[data-theme="dark"] .info-box-title[style*="059669"]{color:#34d399!important}
 html[data-theme="dark"] span[style*="gap:0.55rem"]{color:#e2e8f0!important}
 html[data-theme="dark"] .info-box-title[style*="6366f1"],html[data-theme="dark"] .aidn-tech-pillar-tag em{color:#a5b4fc!important}
-</style>
-<style>
 #seccion-calculadora :is(div,span,p,li,label,small,strong,button,a):not(.aidn-aviso,.aidn-aviso *){color:#e6fff5!important;opacity:1!important}
 #seccion-calculadora .calc-price,#seccion-calculadora .calc-price *{color:#fff!important}
-</style>
-<style>
-#main nav[aria-label="Elige tu camino"]{box-sizing:border-box;max-width:none!important;margin:0!important;padding:0!important}
-</style>
-<style>
-#seccion-calculadora>:not(.aidn-aviso){max-width:none!important;margin-left:0!important;margin-right:0!important;width:auto}
-</style>
-<style>
+#main nav[aria-label="Elige tu camino"]{max-width:none!important;margin:0!important;padding:0!important}
+#seccion-calculadora>:not(.aidn-aviso){max-width:none!important}
 #main .aidn-herr .fila{flex-direction:column;align-items:center;gap:0;padding:1rem .75rem;--l:#10b981}
 #main .aidn-herr .fila.st{--l:#03b4d6}
-.aidn-herr .jefe{display:inline-block;border:2px solid var(--l);border-radius:10px;padding:.45rem 1.5rem;background:#0c2a85;font-size:1.05rem}
+.aidn-herr .jefe{border:2px solid var(--l);border-radius:10px;padding:.45rem 1.5rem;background:#0c2a85;font-size:1.05rem}
 .aidn-herr .rama{display:flex;justify-content:center;position:relative;padding-top:20px}
 .aidn-herr .rama::before,.aidn-herr .hoja::after{content:"";position:absolute;top:0;left:50%;height:20px;border-left:2px solid var(--l)}
 .aidn-herr .hoja{position:relative;padding:20px .4rem 0;text-align:center}
 .aidn-herr .hoja::before{content:"";position:absolute;top:0;left:0;right:0;border-top:2px solid var(--l)}
-.aidn-herr .hoja:first-child::before{left:50%}.aidn-herr .hoja:last-child::before{right:50%}
+.aidn-herr .hoja:first-child::before{left:50%}
+.aidn-herr .hoja:last-child::before{right:50%}
 .aidn-herr .hoja .app{display:inline-block}
 @media (max-width:800px){
-.aidn-herr .rama{flex-direction:column;align-items:center;padding-top:0}
-.aidn-herr .rama::before,.aidn-herr .hoja::before{display:none}
+.aidn-herr .rama{flex-direction:column;align-items:center}
 .aidn-herr .hoja{padding:16px 0 0;display:flex;flex-direction:column;align-items:center}
 .aidn-herr .hoja::after{height:16px}
 }
-</style>
-<style>
 .aidn-corto{text-align:center!important}
 #main .aidn-corto a{color:#fff;font-weight:600;display:inline-block;border:2px solid #03b4d6;border-radius:999px;padding:.4rem 1.25rem;text-decoration:none}
 #herramientas-aidn{scroll-margin-top:1rem}
 @media (max-width:800px){
 .aidn-herr .rama::before,.aidn-herr .hoja::before,.aidn-herr .hoja::after{display:none}
-.aidn-herr .rama{padding-top:4px}.aidn-herr .hoja{padding-top:10px}
+.aidn-herr .rama{padding-top:4px}
+.aidn-herr .hoja{padding-top:10px}
 }
-</style>
-<style>
 .aidn-isr td:last-child,.aidn-isr th:last-child,.aidn-isr td{white-space:nowrap}
-</style>
-<style>
 @media (max-width:640px){
 .aidn-isr thead{display:none}
-.aidn-isr,.aidn-isr tbody,.aidn-isr tr,.aidn-isr td{display:block;width:100%;box-sizing:border-box}
+.aidn-isr,.aidn-isr tbody,.aidn-isr tr,.aidn-isr td{display:block;width:100%}
 .aidn-isr tr{border-bottom:2px solid rgba(3,180,214,.6);padding:.5rem 0}
 .aidn-isr td{display:flex;justify-content:space-between;gap:.75rem;border:0!important;padding:.15rem 0!important;text-align:right!important}
 .aidn-isr td:nth-child(1)::before{content:"Al mes"}
@@ -1685,50 +1651,27 @@ html[data-theme="dark"] .info-box-title[style*="6366f1"],html[data-theme="dark"]
 .aidn-isr td::before{font-weight:600;text-align:left}
 .aidn-isr td{white-space:normal!important;flex-wrap:wrap}
 }
-</style>
-<style>
-.aidn-av{width:100%;border-collapse:collapse;margin:0 0 .75rem}.aidn-av th,.aidn-av td{border-bottom:1px solid rgba(3,180,214,.45);padding:.45rem .6rem;text-align:left;vertical-align:top}
+.aidn-av{width:100%;border-collapse:collapse;margin:0 0 .75rem}
+.aidn-av th,.aidn-av td{border-bottom:1px solid rgba(3,180,214,.45);padding:.45rem .6rem;text-align:left;vertical-align:top}
 #aviso-privacidad ul,#aviso-privacidad ol{padding-left:1.25rem}
-</style>
-<style>
 #main .section-number,#main .section-title .section-number,.toc-number,.subsection-number{color:#fff!important}
 html:not([data-theme="dark"]) .valor-numero{color:#0c2a85!important}
 html[data-theme="dark"] .valor-numero{color:#7dd3fc!important}
 #main .aidn-piewrap{padding-top:0!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important;border:0!important}
 #main .aidn-piewrap .aidn-pie,#main .aidn-piewrap .aidn-privacidad{margin-left:0!important;margin-right:0!important}
-</style>
-<style>
-.container .aidn-piewrap{padding-top:0!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important;border:0!important}
+.container .aidn-piewrap{padding-top:0!important;padding-bottom:0!important}
 .aidn-piewrap .aidn-aviso.aidn-pie,.aidn-piewrap .aidn-privacidad{margin-left:0!important;margin-right:0!important}
-</style>
-<style>
-html body .toc-number,html body .section-number,html body .subsection-number{color:#fff!important}
-</style>
-<style>
-#main nav[aria-label="Elige tu camino"] .aidn-cam:first-child{order:0}
-</style>
-<style>
-#main .aidn-precios{margin:1.25rem 0 0!important;padding:1rem;border-radius:14px;background:rgba(16,185,129,.1);text-align:center}
+#main .aidn-precios{padding:1rem;border-radius:14px;background:rgba(16,185,129,.1);text-align:center}
 #main .aidn-precios a{display:block;padding:.8rem 1rem;border:1px solid rgba(16,185,129,.7);border-radius:10px;font-weight:700;color:inherit;text-decoration:none}
-</style>
-<style>
 .aidn-piewrap .aidn-pie p{text-align:center;text-wrap:balance}
-</style>
-<style>
 @media (max-width:640px){
-#main .tools-grid{grid-template-columns:minmax(0,1fr)!important;justify-items:stretch}
+#main .tools-grid{justify-items:stretch}
 #main .tools-highlight{padding-left:16px!important;padding-right:16px!important}
-#main .tools-grid>.tool-card{margin-left:0!important;margin-right:0!important;min-width:0;box-sizing:border-box}
+#main .tools-grid>.tool-card{min-width:0}
 }
-</style>
-<style>
-[data-aidn-oculto]{display:none!important}
-</style>
-<style>
 .header{padding-top:1.25rem!important;padding-bottom:1.25rem!important}
 .header .logo-container{margin-bottom:.5rem!important}
 .header .logo-container,.header .logo-aidn{height:68px!important;width:auto}
-.header .logo-aidn{margin-left:auto;margin-right:auto}
 .header .tagline{margin-top:.35rem!important}
 @media (max-width:640px){
 .header{padding-top:.75rem!important;padding-bottom:.75rem!important}
@@ -1740,8 +1683,21 @@ html body .toc-number,html body .section-number,html body .subsection-number{col
 #main .aidn-accesos{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.5rem;margin-top:.75rem}
 #main .aidn-accesos a{padding:.5rem!important;font-size:.88rem;line-height:1.3}
 #main .aidn-accesos span{display:none}
-#main .aidn-precios{margin-top:.5rem!important;padding:.5rem}
+#main .aidn-precios{padding:.5rem}
 #main .aidn-precios a{padding:.45rem;font-size:.9rem}
+}
+.aidn-lema{display:none}
+@media (max-width:640px){
+.aidn-piewrap .aidn-lema{display:block;text-align:center;margin:1.25rem 0 0!important;text-wrap:balance}
+#seccion-administrativos table.service-table,#seccion-administrativos table.service-table tbody,#seccion-administrativos table.service-table tr,#seccion-administrativos table.service-table td{display:block!important;width:100%!important;text-align:left!important}
+#seccion-administrativos table.service-table{background:transparent!important;box-shadow:none!important}
+#seccion-administrativos table.service-table thead,#seccion-administrativos table.service-table tr:has(>th){display:none!important}
+#seccion-administrativos table.service-table tr{border:1px solid rgba(3,180,214,.6);border-radius:12px;padding:.85rem;margin:0 0 .75rem}
+#seccion-administrativos table.service-table td{border:0!important;padding:.2rem 0!important;overflow-wrap:normal}
+#seccion-administrativos table.service-table td:first-child{font-size:1rem;font-weight:700}
+#seccion-administrativos table.service-table td.price{font-size:1.45rem}
+#seccion-administrativos table.service-table td.price small{font-size:.82rem;display:inline-block}
+#seccion-administrativos table.service-table td:last-child:not(.price){font-size:.88rem}
 }
 </style>
 </head>
@@ -4062,16 +4018,6 @@ Servicios administrativos, legales y patrimoniales
         </div>
       </div>
 
-      <div data-aidn-oculto class="calc-field" id="calc-field-alcance">
-        <label class="calc-label">Alcance del servicio</label>
-        <div class="calc-toggle-wrap">
-          <button class="calc-toggle-btn active" id="btn-base"
-                   type="button">
-            Base
-          </button>
-        </div>
-      </div>
-
       <div class="calc-field" id="calc-field-cfdi">
         <label class="calc-label" for="calc-cfdi">
           Volumen de facturas
@@ -4145,7 +4091,7 @@ Servicios administrativos, legales y patrimoniales
           <span class="currency">$</span><span id="calc-num">700</span>
         </span>
         <span class="calc-price-period" id="calc-period">POR MES</span>
-        <span class="calc-price-anual" id="calc-anual">Equivale a $8400 anuales</span>
+        <span class="calc-price-anual" id="calc-anual">Equivale a $8400 anuales</span><span class="calc-price-anual" id="calc-apoyo"></span>
       </div>
 
       <div class="calc-scope" id="calc-scope"></div>
@@ -4571,7 +4517,7 @@ Agendar sesión diagnóstica por WhatsApp
 </div><!-- /content -->
 </main>
 
-<div class="content aidn-piewrap"><div class="aidn-aviso aidn-pie"><p><strong>Nuestros expedientes son digitales.</strong> Si tienes documentos en papel, envíalos en lo posible a sauldavila@aidnstrategic.com o por WhatsApp al <span style="white-space:nowrap">+52 81 1063 2844</span>. No envíes contraseñas ni tu e.firma sin acordar antes cómo.</p></div>
+<div class="content aidn-piewrap"><p class="aidn-lema"><em>Diseñamos la estructura estratégica para un crecimiento sostenible.</em></p><div class="aidn-aviso aidn-pie"><p><strong>Nuestros expedientes son digitales.</strong> Si tienes documentos en papel, envíalos en lo posible a sauldavila@aidnstrategic.com o por WhatsApp al <span style="white-space:nowrap">+52 81 1063 2844</span>. No envíes contraseñas ni tu e.firma sin acordar antes cómo.</p></div>
 <p class="aidn-privacidad"><a class="aidn-boton" href="#aviso-privacidad">Consultar el aviso de privacidad</a></p></div>
 <footer class="footer">
 <div class="contact-info">
@@ -4850,7 +4796,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       pkgs:[
         { nombre:'Membresía',
           desc:'Cumplimiento fiscal mensual · Hasta 20 facturas desde marzo de 2027 · Asesoría vía WhatsApp',
-          precio:{cliente:600,externo:600}, desde:0, hasta:20, cfdiIncl:9,
+          precio:{cliente:600,externo:600}, precio2027:{cliente:700,externo:700}, cfdiIncl:9,
           scope:['Cumplimiento fiscal mensual con criterio de negocio',
                  'Asesoría directa vía WhatsApp: respuesta con contexto',
                  'Revisión y validación de facturas antes de que generen un problema',
@@ -4865,7 +4811,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       pkgs:[
         { nombre:'Membresía',
           desc:'Cumplimiento mensual · De una a nueve facturas incluidas sin costo adicional',
-          precio:{cliente:1250,externo:1250}, desde:0, hasta:20, cfdiIncl:9,
+          precio:{cliente:1250,externo:1250}, precio2027:{cliente:1400,externo:1400}, cfdiIncl:9,
           scope:['Cumplimiento fiscal mensual con criterio de negocio',
                  'Presentación de declaraciones con verificación de acuse',
                  'Validación de facturas: revisadas antes de que generen un problema',
@@ -4880,7 +4826,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       pkgs:[
         { nombre:'Cumplimiento anual · Cliente',
           desc:'Ejercicio fiscal completo · Hasta nueve facturas anuales incluidas',
-          precio:{cliente:3800,externo:3800}, desde:0, hasta:99,
+          precio:{cliente:3800,externo:3800}, precio2027:{cliente:4100,externo:4100},
           scope:['Cumplimiento fiscal del ejercicio',
                  'Gestión de facturas emitidas',
                  'Hasta nueve facturas anuales incluidas',
@@ -4888,7 +4834,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
           excl:[] },
         { nombre:'Cumplimiento anual · Externo',
           desc:'Ejercicio fiscal completo · Hasta nueve facturas anuales incluidas',
-          precio:{cliente:3800,externo:5500}, desde:0, hasta:99,
+          precio:{cliente:3800,externo:5500}, precio2027:{cliente:4100,externo:6400},
           scope:['Cumplimiento fiscal del ejercicio',
                  'Gestión de facturas emitidas',
                  'Hasta nueve facturas anuales incluidas',
@@ -4902,7 +4848,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
         { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual y procesamiento de archivos XML',
-          precio:{cliente:875,externo:875}, desde:0, hasta:99,
+          precio:{cliente:875,externo:875}, precio2027:{cliente:950,externo:950},
           scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML para ISR e IVA'],
           excl:['El cliente emite sus propias facturas'] }
       ],
@@ -4913,7 +4859,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
         { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual para profesionales de la salud',
-          precio:{cliente:1650,externo:1650}, desde:0, hasta:99,
+          precio:{cliente:1650,externo:1650}, precio2027:{cliente:1800,externo:1800},
           scope:['Cumplimiento fiscal mensual','Procesamiento de facturas','Asesoría fiscal'],
           excl:[] }
       ],
@@ -4924,7 +4870,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
         { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual',
-          precio:{cliente:1100,externo:1100}, desde:0, hasta:99,
+          precio:{cliente:1100,externo:1100}, precio2027:{cliente:1200,externo:1200},
           scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML'],
           excl:['El cliente emite sus propias facturas'] }
       ],
@@ -4935,7 +4881,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       periodo:'POR MES', anual:true, usaCFDI:false,
       pkgs:[
         { nombre:'Membresía',    desc:'Cumplimiento fiscal mensual',
-          precio:{cliente:1300,externo:1300}, desde:0, hasta:99,
+          precio:{cliente:1300,externo:1300}, precio2027:{cliente:1500,externo:1500},
           scope:['Cumplimiento fiscal mensual','Procesamiento de archivos XML'],
           excl:['El cliente emite sus propias facturas'] }
       ],
@@ -4947,7 +4893,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       pkgs:[
         { nombre:'Declaración anual',
           desc:'Cálculo, presentación y optimización de deducciones personales',
-          precio:{cliente:550,externo:650}, desde:0, hasta:99,
+          precio:{cliente:550,externo:650}, precio2027:{cliente:650,externo:850},
           scope:['Cálculo integral de obligaciones fiscales anuales',
                  'Presentación electrónica de declaración ante el SAT',
                  'Análisis y optimización de deducciones personales autorizadas'],
@@ -4961,7 +4907,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       pkgs:[
         { nombre:'Inscripción Modalidad 10',
           desc:'Trámite de alta, asesoría documental y seguimiento',
-          precio:{cliente:575,externo:575}, desde:0, hasta:99,
+          precio:{cliente:575,externo:575}, precio2027:{cliente:600,externo:600},
           scope:['Trámite de alta ante el IMSS','Asesoría en documentación requerida',
                  'Seguimiento de gestión'],
           excl:[] }
@@ -4974,7 +4920,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       pkgs:[
         { nombre:'Hojas de pago mensuales',
           desc:'Líneas de captura IMSS mensuales, seguimiento y alertas de vencimiento',
-          precio:{cliente:150,externo:150}, desde:0, hasta:99,
+          precio:{cliente:150,externo:150}, precio2027:{cliente:175,externo:175},
           scope:['Emisión mensual de líneas de captura IMSS',
                  'Seguimiento de cumplimiento de pagos',
                  'Alertas de vencimiento',
@@ -4987,12 +4933,10 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
 
 
   let tipo     = 'cliente';
-  let alcance  = 'base';
   let imssCombo = false;
 
   function fmt(n) { const t = String(Math.round(n)); return t.length > 4 ? t.replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f') : t; }
 
-  function anualEl0() { return document.getElementById('calc-anual'); }
   function animPrice(newVal) {
     const el    = document.getElementById('calc-price-el');
     const numEl = document.getElementById('calc-num');
@@ -5000,7 +4944,9 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     el.classList.remove('animating');
     void el.offsetWidth;
     el.classList.add('animating');
-    numEl.textContent = fmt(newVal);
+    numEl.textContent = newVal ? fmt(newVal) : 'Incluido';
+    const moneda = numEl.previousElementSibling;
+    if (moneda) moneda.style.display = newVal ? '' : 'none';
   }
 
   function setTipo(t) {
@@ -5009,15 +4955,6 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     const btnE = document.getElementById('btn-externo');
     if (btnC) btnC.classList.toggle('active', t === 'cliente');
     if (btnE) btnE.classList.toggle('active', t === 'externo');
-    calcUpdate();
-  }
-
-  function setAlcance(a) {
-    alcance = a;
-    const bB = document.getElementById('btn-base');
-    const bI = document.getElementById('btn-integral');
-    if (bB) bB.classList.toggle('active', a === 'base');
-    if (bI) bI.classList.toggle('active', a === 'integral');
     calcUpdate();
   }
 
@@ -5043,9 +4980,6 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     const fCfdi = document.getElementById('calc-field-cfdi');
     const fEmp  = document.getElementById('calc-field-empleadores');
     const fImss = document.getElementById('calc-field-imss-combo');
-    const fAlc  = document.getElementById('calc-field-alcance');
-    const tieneAlcance = data.pkgs.length === 2 && data.pkgs[0].nombre === 'Base' && data.pkgs[1].nombre === 'Integral';
-    if (fAlc)  fAlc.style.display  = tieneAlcance ? '' : 'none';
     if (fCfdi) fCfdi.style.display = data.usaCFDI ? '' : 'none';
     if (fEmp)  fEmp.style.display  = reg === 'sueldos' ? '' : 'none';
     if (fImss) fImss.style.display = reg === 'imss_pagos' ? '' : 'none';
@@ -5061,15 +4995,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     if (cfdiTope) cfdiTope.textContent = 'Con más de 20 facturas ' + (esAnual ? 'al año' : 'al mes') + ', AIDN capacita al cliente para que las elabore por su cuenta.';
 
     /* Seleccionar paquete */
-    const pkgs = data.pkgs;
-    let pkg = pkgs[pkgs.length - 1];
-    if (tieneAlcance) {
-      pkg = pkgs[0];
-    } else if (reg === 'resico_primario') {
-      pkg = (tipo === 'externo') ? pkgs[1] : pkgs[0];
-    } else {
-      pkg = pkgs[0];
-    }
+    const pkg = data.pkgs[(reg === 'resico_primario' && tipo === 'externo') ? 1 : 0];
 
     /* Precio */
     let precio = pkg.precio[tipo] || pkg.precio.externo;
@@ -5090,16 +5016,9 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
 
     /* Actualizar UI — textContent donde posible, innerHTML solo para datos internos seguros */
     /* Precio principal: vigente a partir del 1 de marzo de 2027; el actual queda como apoyo */
-    const N = {600:700,900:1050,1250:1400,1900:2150,875:950,1300:1400,1650:1800,2300:2500,1100:1200,1800:2000,2200:2500,3800:4100,5500:6400,550:650,650:850,575:600};
-    if (reg === 'aeyp_hotel') N[1300] = 1500;
-    if (reg === 'imss_pagos') { N[150] = 175; N[75] = 0; }
-    const actual = precio;
-    let base = pkg.precio[tipo] || pkg.precio.externo;
-    if (reg === 'imss_pagos' && imssCombo) base = 75;
-    precio = (base in N) ? N[base] : base;
-    let apoyo = document.getElementById('calc-apoyo');
-    if (!apoyo && anualEl0()) { apoyo = document.createElement('span'); apoyo.id = 'calc-apoyo'; apoyo.className = 'calc-price-anual'; anualEl0().after(apoyo); }
-    if (apoyo) apoyo.textContent = 'Vigente hasta el 28/02/2027: $' + fmt(actual);
+    const apoyo = document.getElementById('calc-apoyo');
+    if (apoyo) apoyo.textContent = 'Vigente hasta el 28/02/2027: $' + fmt(precio);
+    precio = (reg === 'imss_pagos' && imssCombo) ? 0 : (pkg.precio2027[tipo] ?? pkg.precio2027.externo);
     animPrice(precio);
     const pkgNameEl = document.getElementById('calc-pkg-name');
     const pkgDescEl = document.getElementById('calc-pkg-desc');
@@ -5121,6 +5040,7 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
       if (data.anual && data.periodo.indexOf('MES') > -1) {
         anualEl.textContent = 'Equivale a $' + fmt(precio * 12) + ' anuales';
         anualEl.style.display = '';
+        anualEl.style.visibility = precio ? '' : 'hidden';
       } else {
         anualEl.style.display = 'none';
       }
@@ -5155,10 +5075,6 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
     if (cfdiEl) cfdiEl.addEventListener('input', calcUpdate);
 
     /* Toggle tipo solicitante */
-    const btnBase = document.getElementById('btn-base');
-    const btnInt  = document.getElementById('btn-integral');
-    if (btnBase) btnBase.addEventListener('click', () => setAlcance('base'));
-    if (btnInt)  btnInt.addEventListener('click', () => setAlcance('integral'));
 
     const btnC = document.getElementById('btn-cliente');
     const btnE = document.getElementById('btn-externo');
@@ -5884,14 +5800,5 @@ window.AIDNTheme = { toggle: toggleTheme, apply: applyTheme, get: () => state.th
 })();
 </script>
 
-<script>
-/* Líneas del IMSS para miembros: mostrar «Incluido» en lugar de $0 */
-(function(){var n=document.getElementById('calc-num');if(!n)return;
-function f(){var z=n.textContent.trim()==='0'||n.textContent.trim()==='Incluido';
-if(n.textContent.trim()==='0')n.textContent='Incluido';
-var c=n.previousElementSibling;if(c&&c.textContent.trim()==='$')c.style.display=z?'none':'';
-var a=document.getElementById('calc-anual');if(a)a.style.visibility=z?'hidden':'';}
-new MutationObserver(f).observe(n,{childList:true,characterData:true,subtree:true});f();})();
-</script>
 </body>
 </html>
